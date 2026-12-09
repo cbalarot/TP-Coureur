@@ -1,0 +1,7002 @@
+[
+  {
+    "categorie": "M7",
+    "temps": "02:15:51",
+    "genre": "M",
+    "nom": "COHEN",
+    "prenom": "Frédéric"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:13:23",
+    "genre": "M",
+    "nom": "PETER",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:10:51",
+    "genre": "M",
+    "nom": "TAVERNIER",
+    "prenom": "Bernard"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:15:26",
+    "genre": "M",
+    "nom": "SANTONI",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:41:57",
+    "genre": "M",
+    "nom": "DECLERCQ",
+    "prenom": "Georges"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:58:25",
+    "genre": "M",
+    "nom": "BAUD",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:58:31",
+    "genre": "M",
+    "nom": "LEVESQUE",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:38:16",
+    "genre": "M",
+    "nom": "DUFLOT",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:24:41",
+    "genre": "M",
+    "nom": "GRIGNON",
+    "prenom": "Kevin"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:55:02",
+    "genre": "M",
+    "nom": "TAUPIN",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:36:57",
+    "genre": "M",
+    "nom": "PIERRON",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:00:57",
+    "genre": "M",
+    "nom": "DUVIVIER",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:04:46",
+    "genre": "M",
+    "nom": "LEGRAND",
+    "prenom": "Charles"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:41:50",
+    "genre": "M",
+    "nom": "MATHIS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:11:59",
+    "genre": "M",
+    "nom": "MILLE",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:58:49",
+    "genre": "M",
+    "nom": "DURANT",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:32:56",
+    "genre": "M",
+    "nom": "GIRY",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:57:05",
+    "genre": "M",
+    "nom": "ALLART",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:51:48",
+    "genre": "M",
+    "nom": "PEREZ",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:25:04",
+    "genre": "M",
+    "nom": "BONNOT",
+    "prenom": "Yves"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:43:14",
+    "genre": "M",
+    "nom": "MAROT",
+    "prenom": "Maxime"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:25:26",
+    "genre": "M",
+    "nom": "LEBLANC",
+    "prenom": "Francis"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:45:29",
+    "genre": "M",
+    "nom": "BLAIS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:29:38",
+    "genre": "M",
+    "nom": "HENAFF",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:42:54",
+    "genre": "M",
+    "nom": "BAUDIN",
+    "prenom": "François"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:42:29",
+    "genre": "M",
+    "nom": "BERRY",
+    "prenom": "Yves"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:09:18",
+    "genre": "M",
+    "nom": "LESCURE",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:39:40",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Jonathan"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:03:18",
+    "genre": "M",
+    "nom": "PINSON",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:11:52",
+    "genre": "M",
+    "nom": "POIRIER",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:34:23",
+    "genre": "M",
+    "nom": "CHARTIER",
+    "prenom": "Sébastien"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:38:51",
+    "genre": "M",
+    "nom": "BARBET",
+    "prenom": "Olivier"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:29:06",
+    "genre": "M",
+    "nom": "PERRET",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:26:19",
+    "genre": "M",
+    "nom": "DELPLANQUE",
+    "prenom": "François"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:39:41",
+    "genre": "M",
+    "nom": "BOURCIER",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:19:04",
+    "genre": "M",
+    "nom": "RUIZ",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:14:01",
+    "genre": "M",
+    "nom": "BUSSON",
+    "prenom": "Robert"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:03:10",
+    "genre": "M",
+    "nom": "SELLIER",
+    "prenom": "Jean-paul"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:34:37",
+    "genre": "M",
+    "nom": "GRESSIER",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:25:36",
+    "genre": "M",
+    "nom": "KOHLER",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:27:04",
+    "genre": "M",
+    "nom": "FONTAINE",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:21:53",
+    "genre": "M",
+    "nom": "LABORDE",
+    "prenom": "Thomas"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:08:04",
+    "genre": "M",
+    "nom": "PARISOT",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:11:17",
+    "genre": "M",
+    "nom": "MICHELET",
+    "prenom": "Philippe"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:45:33",
+    "genre": "M",
+    "nom": "HERY",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:55:38",
+    "genre": "M",
+    "nom": "DELCROIX",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:06:11",
+    "genre": "M",
+    "nom": "GOETZ",
+    "prenom": "Sylvain"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:21:43",
+    "genre": "M",
+    "nom": "HAREL",
+    "prenom": "Antoine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:36:05",
+    "genre": "M",
+    "nom": "FONTAINE",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:13:18",
+    "genre": "M",
+    "nom": "GAYET",
+    "prenom": "Roger"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:06:42",
+    "genre": "M",
+    "nom": "MARIE",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:17:25",
+    "genre": "M",
+    "nom": "FAIVRE",
+    "prenom": "Gérard"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:11:27",
+    "genre": "M",
+    "nom": "CAMUS",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:38:20",
+    "genre": "M",
+    "nom": "DECROIX",
+    "prenom": "Nicolas"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:14:10",
+    "genre": "M",
+    "nom": "DENYS",
+    "prenom": "Olivier"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:04:02",
+    "genre": "M",
+    "nom": "MOLINIER",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:28:27",
+    "genre": "M",
+    "nom": "RAYMOND",
+    "prenom": "Cyril"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:31:23",
+    "genre": "M",
+    "nom": "BORDAS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:17:09",
+    "genre": "M",
+    "nom": "MAURY",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:20:35",
+    "genre": "M",
+    "nom": "QUERE",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:40:24",
+    "genre": "M",
+    "nom": "BERGERET",
+    "prenom": "Jean-claude"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:06:05",
+    "genre": "M",
+    "nom": "OLIVE",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:27:36",
+    "genre": "M",
+    "nom": "DUEZ",
+    "prenom": "Jérémy"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:31:17",
+    "genre": "M",
+    "nom": "SANTOS",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:02:06",
+    "genre": "M",
+    "nom": "BUREL",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:50",
+    "genre": "M",
+    "nom": "JAFFRE",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:18:47",
+    "genre": "M",
+    "nom": "COURET",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:30:08",
+    "genre": "M",
+    "nom": "LETELLIER",
+    "prenom": "Mickaël"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:50:24",
+    "genre": "M",
+    "nom": "JOLY",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:10:31",
+    "genre": "M",
+    "nom": "LEFRANCOIS",
+    "prenom": "Robert"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:26:21",
+    "genre": "M",
+    "nom": "GONZALEZ",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:54:36",
+    "genre": "M",
+    "nom": "SALMON",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:28:35",
+    "genre": "M",
+    "nom": "GUY",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:29:25",
+    "genre": "M",
+    "nom": "PASTOR",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:46:15",
+    "genre": "M",
+    "nom": "PHILIBERT",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:39:32",
+    "genre": "M",
+    "nom": "CROS",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:55:11",
+    "genre": "M",
+    "nom": "LEBRETON",
+    "prenom": "Emmanuel"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:55:05",
+    "genre": "M",
+    "nom": "SAILLARD",
+    "prenom": "Didier"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:26:44",
+    "genre": "M",
+    "nom": "LUCAS",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:14:20",
+    "genre": "M",
+    "nom": "TRAN",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:20:52",
+    "genre": "M",
+    "nom": "DUCROT",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:41:07",
+    "genre": "M",
+    "nom": "ROSSIGNOL",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:12:09",
+    "genre": "M",
+    "nom": "MARAIS",
+    "prenom": "Alexis"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:02:28",
+    "genre": "M",
+    "nom": "VAILLANT",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:02:46",
+    "genre": "M",
+    "nom": "CORNU",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:17:02",
+    "genre": "M",
+    "nom": "VILAIN",
+    "prenom": "Jacques"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:50:27",
+    "genre": "M",
+    "nom": "SERGENT",
+    "prenom": "Julien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:44:41",
+    "genre": "M",
+    "nom": "CANU",
+    "prenom": "Georges"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:45:10",
+    "genre": "M",
+    "nom": "COMPAGNON",
+    "prenom": "Benoît"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:51:40",
+    "genre": "M",
+    "nom": "DELACOUR",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:41:49",
+    "genre": "M",
+    "nom": "GABRIEL",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:46:40",
+    "genre": "M",
+    "nom": "RABIER",
+    "prenom": "Gérard"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:24:59",
+    "genre": "M",
+    "nom": "DELACOUR",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:07:24",
+    "genre": "M",
+    "nom": "HARDOUIN",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:08:42",
+    "genre": "M",
+    "nom": "DELHAYE",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:03:41",
+    "genre": "M",
+    "nom": "SCHWARTZ",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:51:30",
+    "genre": "M",
+    "nom": "SAVIN",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:14:15",
+    "genre": "M",
+    "nom": "COURTIN",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:59:38",
+    "genre": "M",
+    "nom": "CHEVRIER",
+    "prenom": "Louis"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:24:49",
+    "genre": "M",
+    "nom": "GRAND",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:54:27",
+    "genre": "M",
+    "nom": "COHEN",
+    "prenom": "Frédéric"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:02:37",
+    "genre": "M",
+    "nom": "PETER",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:42:53",
+    "genre": "M",
+    "nom": "TAVERNIER",
+    "prenom": "Bernard"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:12:01",
+    "genre": "M",
+    "nom": "SANTONI",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:52:06",
+    "genre": "M",
+    "nom": "DECLERCQ",
+    "prenom": "Georges"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:22:30",
+    "genre": "M",
+    "nom": "BAUD",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:11:09",
+    "genre": "M",
+    "nom": "LEVESQUE",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:35:09",
+    "genre": "M",
+    "nom": "DUFLOT",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:55:34",
+    "genre": "M",
+    "nom": "GRIGNON",
+    "prenom": "Kevin"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:00:44",
+    "genre": "M",
+    "nom": "TAUPIN",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:10:46",
+    "genre": "M",
+    "nom": "PIERRON",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:44:04",
+    "genre": "M",
+    "nom": "DUVIVIER",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:55:18",
+    "genre": "M",
+    "nom": "LEGRAND",
+    "prenom": "Charles"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:39:25",
+    "genre": "M",
+    "nom": "MATHIS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:07:44",
+    "genre": "M",
+    "nom": "MILLE",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:51:11",
+    "genre": "M",
+    "nom": "DURANT",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:36:55",
+    "genre": "M",
+    "nom": "GIRY",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:45:21",
+    "genre": "M",
+    "nom": "ALLART",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:26:38",
+    "genre": "M",
+    "nom": "PEREZ",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:28:03",
+    "genre": "M",
+    "nom": "BONNOT",
+    "prenom": "Yves"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:40",
+    "genre": "M",
+    "nom": "MAROT",
+    "prenom": "Maxime"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:45:55",
+    "genre": "M",
+    "nom": "LEBLANC",
+    "prenom": "Francis"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:09:47",
+    "genre": "M",
+    "nom": "BLAIS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:48:53",
+    "genre": "M",
+    "nom": "HENAFF",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:05:53",
+    "genre": "M",
+    "nom": "BAUDIN",
+    "prenom": "François"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:14:29",
+    "genre": "M",
+    "nom": "BERRY",
+    "prenom": "Yves"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:56:14",
+    "genre": "M",
+    "nom": "LESCURE",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:11:19",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Jonathan"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:37:08",
+    "genre": "M",
+    "nom": "PINSON",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:34:30",
+    "genre": "M",
+    "nom": "POIRIER",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:14:51",
+    "genre": "M",
+    "nom": "CHARTIER",
+    "prenom": "Sébastien"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:50:39",
+    "genre": "M",
+    "nom": "BARBET",
+    "prenom": "Olivier"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:13:20",
+    "genre": "M",
+    "nom": "PERRET",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:57:49",
+    "genre": "M",
+    "nom": "DELPLANQUE",
+    "prenom": "François"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:23:34",
+    "genre": "M",
+    "nom": "BOURCIER",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:17:53",
+    "genre": "M",
+    "nom": "RUIZ",
+    "prenom": "René"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:36:12",
+    "genre": "M",
+    "nom": "BUSSON",
+    "prenom": "Robert"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:14:23",
+    "genre": "M",
+    "nom": "SELLIER",
+    "prenom": "Jean-paul"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:46:06",
+    "genre": "M",
+    "nom": "GRESSIER",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:14:36",
+    "genre": "M",
+    "nom": "KOHLER",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:48:53",
+    "genre": "M",
+    "nom": "FONTAINE",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:01:25",
+    "genre": "M",
+    "nom": "LABORDE",
+    "prenom": "Thomas"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:08:58",
+    "genre": "M",
+    "nom": "PARISOT",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:49:03",
+    "genre": "M",
+    "nom": "MICHELET",
+    "prenom": "Philippe"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:55:38",
+    "genre": "M",
+    "nom": "HERY",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:11:43",
+    "genre": "M",
+    "nom": "DELCROIX",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:43:40",
+    "genre": "M",
+    "nom": "GOETZ",
+    "prenom": "Sylvain"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:32:22",
+    "genre": "M",
+    "nom": "HAREL",
+    "prenom": "Antoine"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:45:42",
+    "genre": "M",
+    "nom": "FONTAINE",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:53:57",
+    "genre": "M",
+    "nom": "GAYET",
+    "prenom": "Roger"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:45:33",
+    "genre": "M",
+    "nom": "MARIE",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:55:13",
+    "genre": "M",
+    "nom": "FAIVRE",
+    "prenom": "Gérard"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:31:05",
+    "genre": "M",
+    "nom": "CAMUS",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:07:46",
+    "genre": "M",
+    "nom": "DECROIX",
+    "prenom": "Nicolas"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:34:28",
+    "genre": "M",
+    "nom": "DENYS",
+    "prenom": "Olivier"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:07:54",
+    "genre": "M",
+    "nom": "MOLINIER",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:49:14",
+    "genre": "M",
+    "nom": "RAYMOND",
+    "prenom": "Cyril"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:22:06",
+    "genre": "M",
+    "nom": "BORDAS",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:38:12",
+    "genre": "M",
+    "nom": "MAURY",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:45:47",
+    "genre": "M",
+    "nom": "QUERE",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:27:40",
+    "genre": "M",
+    "nom": "BERGERET",
+    "prenom": "Jean-claude"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:53:28",
+    "genre": "M",
+    "nom": "OLIVE",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:28:27",
+    "genre": "M",
+    "nom": "DUEZ",
+    "prenom": "Jérémy"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:49:53",
+    "genre": "M",
+    "nom": "SANTOS",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:00:54",
+    "genre": "M",
+    "nom": "BUREL",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:55:26",
+    "genre": "M",
+    "nom": "JAFFRE",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:23:24",
+    "genre": "M",
+    "nom": "COURET",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:20:02",
+    "genre": "M",
+    "nom": "LETELLIER",
+    "prenom": "Mickaël"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:29:02",
+    "genre": "M",
+    "nom": "JOLY",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:41:59",
+    "genre": "M",
+    "nom": "LEFRANCOIS",
+    "prenom": "Robert"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:03:13",
+    "genre": "M",
+    "nom": "GONZALEZ",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:17:18",
+    "genre": "M",
+    "nom": "SALMON",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:48:06",
+    "genre": "M",
+    "nom": "GUY",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:54:27",
+    "genre": "M",
+    "nom": "PASTOR",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:40:26",
+    "genre": "M",
+    "nom": "PHILIBERT",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:32:09",
+    "genre": "M",
+    "nom": "CROS",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:34:04",
+    "genre": "M",
+    "nom": "LEBRETON",
+    "prenom": "Emmanuel"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:55:19",
+    "genre": "M",
+    "nom": "SAILLARD",
+    "prenom": "Didier"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:25:26",
+    "genre": "M",
+    "nom": "LUCAS",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:05:38",
+    "genre": "M",
+    "nom": "TRAN",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:13:42",
+    "genre": "M",
+    "nom": "DUCROT",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:06",
+    "genre": "M",
+    "nom": "ROSSIGNOL",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:57:37",
+    "genre": "M",
+    "nom": "MARAIS",
+    "prenom": "Alexis"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:25:59",
+    "genre": "M",
+    "nom": "VAILLANT",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:06:35",
+    "genre": "M",
+    "nom": "CORNU",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:01:17",
+    "genre": "M",
+    "nom": "VILAIN",
+    "prenom": "Jacques"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:09:42",
+    "genre": "M",
+    "nom": "SERGENT",
+    "prenom": "Julien"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:02:52",
+    "genre": "M",
+    "nom": "CANU",
+    "prenom": "Georges"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:52:12",
+    "genre": "M",
+    "nom": "COMPAGNON",
+    "prenom": "Benoît"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:48:13",
+    "genre": "M",
+    "nom": "DELACOUR",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:26:21",
+    "genre": "M",
+    "nom": "GABRIEL",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:12:04",
+    "genre": "M",
+    "nom": "RABIER",
+    "prenom": "Gérard"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:15:53",
+    "genre": "M",
+    "nom": "DELACOUR",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:41:29",
+    "genre": "M",
+    "nom": "HARDOUIN",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:37:54",
+    "genre": "M",
+    "nom": "DELHAYE",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:35:49",
+    "genre": "M",
+    "nom": "SCHWARTZ",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:22:34",
+    "genre": "M",
+    "nom": "SAVIN",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:21:46",
+    "genre": "M",
+    "nom": "COURTIN",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:44:31",
+    "genre": "M",
+    "nom": "CHEVRIER",
+    "prenom": "Louis"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:01:23",
+    "genre": "M",
+    "nom": "GRAND",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:15:47",
+    "genre": "M",
+    "nom": "GARREAU",
+    "prenom": "Kevin"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:47:44",
+    "genre": "M",
+    "nom": "BO",
+    "prenom": "Stéphane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:06:21",
+    "genre": "M",
+    "nom": "GRANGER",
+    "prenom": "Romain"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:50:22",
+    "genre": "M",
+    "nom": "DEPREZ",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:22:07",
+    "genre": "M",
+    "nom": "HERMAN",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:16:15",
+    "genre": "M",
+    "nom": "VERON",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:56:34",
+    "genre": "M",
+    "nom": "POULIQUEN",
+    "prenom": "Jacques"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:46:47",
+    "genre": "M",
+    "nom": "ROMAN",
+    "prenom": "Fabien"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:33:35",
+    "genre": "M",
+    "nom": "PIAT",
+    "prenom": "Lionel"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:29:28",
+    "genre": "M",
+    "nom": "BACHELET",
+    "prenom": "Emmanuel"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:58:48",
+    "genre": "M",
+    "nom": "DULAC",
+    "prenom": "Thierry"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:13:10",
+    "genre": "M",
+    "nom": "DAVAL",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:16:45",
+    "genre": "M",
+    "nom": "BRACHET",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:27:14",
+    "genre": "M",
+    "nom": "FRAISSE",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:11:03",
+    "genre": "M",
+    "nom": "GALLEN",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:02:16",
+    "genre": "M",
+    "nom": "LAUDE",
+    "prenom": "Marcel"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:02:54",
+    "genre": "M",
+    "nom": "CABARET",
+    "prenom": "Fabien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:30:59",
+    "genre": "M",
+    "nom": "GUEGUEN",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:12:08",
+    "genre": "M",
+    "nom": "BAUMANN",
+    "prenom": "Mathieu"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:08:13",
+    "genre": "M",
+    "nom": "RABIER",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:49:44",
+    "genre": "M",
+    "nom": "BOIDIN",
+    "prenom": "Lucien"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:19:21",
+    "genre": "M",
+    "nom": "RAVEL",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:55:07",
+    "genre": "M",
+    "nom": "LAURENT",
+    "prenom": "Thierry"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:18:21",
+    "genre": "M",
+    "nom": "MILLE",
+    "prenom": "Romain"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:49:18",
+    "genre": "M",
+    "nom": "CLERC",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:20:11",
+    "genre": "M",
+    "nom": "JACQUOT",
+    "prenom": "Benjamin"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:59:58",
+    "genre": "M",
+    "nom": "DELAMARE",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:07:04",
+    "genre": "M",
+    "nom": "GERARD",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:35:34",
+    "genre": "M",
+    "nom": "BOUDET",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:20:21",
+    "genre": "M",
+    "nom": "GOURDON",
+    "prenom": "Jean-paul"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:21:53",
+    "genre": "M",
+    "nom": "FROMONT",
+    "prenom": "Jérémy"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:55:56",
+    "genre": "M",
+    "nom": "RIVET",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:30:47",
+    "genre": "M",
+    "nom": "GRALL",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:14:17",
+    "genre": "M",
+    "nom": "JEANNOT",
+    "prenom": "Sébastien"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:40:57",
+    "genre": "M",
+    "nom": "POLI",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:10:29",
+    "genre": "M",
+    "nom": "WALTER",
+    "prenom": "Jean-marie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:15:14",
+    "genre": "M",
+    "nom": "FAIVRE",
+    "prenom": "Patrick"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:38:15",
+    "genre": "M",
+    "nom": "PAIN",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:34:16",
+    "genre": "M",
+    "nom": "DULAC",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:55:33",
+    "genre": "M",
+    "nom": "MARQUES",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:42:11",
+    "genre": "M",
+    "nom": "SCHMITT",
+    "prenom": "Jacques"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:21:02",
+    "genre": "M",
+    "nom": "LESAGE",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:01:31",
+    "genre": "M",
+    "nom": "LESUEUR",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:14:04",
+    "genre": "M",
+    "nom": "DIEU",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:41:52",
+    "genre": "M",
+    "nom": "ROSE",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:35:09",
+    "genre": "M",
+    "nom": "DIEU",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:14:16",
+    "genre": "M",
+    "nom": "BERTAUX",
+    "prenom": "Francis"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:28:34",
+    "genre": "M",
+    "nom": "CABOT",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:55:59",
+    "genre": "M",
+    "nom": "FONTENEAU",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:21:32",
+    "genre": "M",
+    "nom": "GUILLET",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:39:54",
+    "genre": "M",
+    "nom": "LAHAYE",
+    "prenom": "Gérard"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:10:51",
+    "genre": "M",
+    "nom": "COTE",
+    "prenom": "Emmanuel"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:31:43",
+    "genre": "M",
+    "nom": "JESTIN",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:20:08",
+    "genre": "M",
+    "nom": "DURAND",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:57:31",
+    "genre": "M",
+    "nom": "LUCAS",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:45:03",
+    "genre": "M",
+    "nom": "BAUDUIN",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:07:29",
+    "genre": "M",
+    "nom": "LECLERE",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:25:20",
+    "genre": "M",
+    "nom": "GAUCHER",
+    "prenom": "Stéphane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:25:54",
+    "genre": "M",
+    "nom": "NAVARRO",
+    "prenom": "Anthony"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:11:59",
+    "genre": "M",
+    "nom": "GRAVIER",
+    "prenom": "Jean-marc"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:26:49",
+    "genre": "M",
+    "nom": "ROBILLARD",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:28:25",
+    "genre": "M",
+    "nom": "ROSSET",
+    "prenom": "André"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:56:59",
+    "genre": "M",
+    "nom": "JAMES",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:57:18",
+    "genre": "M",
+    "nom": "LOZANO",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:51:20",
+    "genre": "M",
+    "nom": "VERHAEGHE",
+    "prenom": "Sylvain"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:42:21",
+    "genre": "M",
+    "nom": "ROUSSELLE",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:26:42",
+    "genre": "M",
+    "nom": "MOI",
+    "prenom": "Thierry"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:50",
+    "genre": "M",
+    "nom": "THIBAULT",
+    "prenom": "Thomas"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:17:47",
+    "genre": "M",
+    "nom": "RICCI",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:14:40",
+    "genre": "M",
+    "nom": "SALVADOR",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:32:52",
+    "genre": "M",
+    "nom": "BABIN",
+    "prenom": "Lucien"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:33:30",
+    "genre": "M",
+    "nom": "COMTE",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:40:23",
+    "genre": "M",
+    "nom": "JULLIEN",
+    "prenom": "Mathieu"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:11:13",
+    "genre": "M",
+    "nom": "MARCHAND",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:05:23",
+    "genre": "M",
+    "nom": "CHATELET",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:22:21",
+    "genre": "M",
+    "nom": "DEMARET",
+    "prenom": "Paul"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:08:54",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:47:29",
+    "genre": "M",
+    "nom": "PIRES",
+    "prenom": "Fabien"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:59:19",
+    "genre": "M",
+    "nom": "RIZZO",
+    "prenom": "Jean-claude"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:08",
+    "genre": "M",
+    "nom": "BRUNEAU",
+    "prenom": "Sébastien"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:42:15",
+    "genre": "M",
+    "nom": "SEGUIN",
+    "prenom": "Eric"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:29:59",
+    "genre": "M",
+    "nom": "ROUSSEL",
+    "prenom": "Julien"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:46:58",
+    "genre": "M",
+    "nom": "BOUTET",
+    "prenom": "André"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:35:56",
+    "genre": "M",
+    "nom": "CLAUDE",
+    "prenom": "Julien"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:58:04",
+    "genre": "M",
+    "nom": "RIPOLL",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:48",
+    "genre": "M",
+    "nom": "GONTIER",
+    "prenom": "Gilles"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:42:39",
+    "genre": "M",
+    "nom": "COUTURE",
+    "prenom": "Georges"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:34:03",
+    "genre": "M",
+    "nom": "ANQUETIL",
+    "prenom": "Kevin"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:56:03",
+    "genre": "M",
+    "nom": "MARAIS",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:10:33",
+    "genre": "M",
+    "nom": "THIBAUD",
+    "prenom": "Marcel"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:05:42",
+    "genre": "M",
+    "nom": "LEMAIRE",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:07:34",
+    "genre": "M",
+    "nom": "MASSE",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:08:24",
+    "genre": "M",
+    "nom": "CHARVET",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:34:02",
+    "genre": "M",
+    "nom": "DEVOS",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:58:38",
+    "genre": "M",
+    "nom": "SUTTER",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:44:48",
+    "genre": "M",
+    "nom": "POUGET",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:41:22",
+    "genre": "M",
+    "nom": "ROTH",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:29:52",
+    "genre": "M",
+    "nom": "TROUVE",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:24:38",
+    "genre": "M",
+    "nom": "BRAUN",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:37:17",
+    "genre": "M",
+    "nom": "SAUNIER",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:45:02",
+    "genre": "M",
+    "nom": "HABERT",
+    "prenom": "Arnaud"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:05:02",
+    "genre": "M",
+    "nom": "BARRIERE",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:41:42",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Ludovic"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:40:17",
+    "genre": "M",
+    "nom": "DOUCET",
+    "prenom": "Claude"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:09:20",
+    "genre": "M",
+    "nom": "NOURRY",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:59:42",
+    "genre": "M",
+    "nom": "PRUDHOMME",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:54:26",
+    "genre": "M",
+    "nom": "VILLENEUVE",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:50:25",
+    "genre": "M",
+    "nom": "SALOMON",
+    "prenom": "Patrice"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:48:58",
+    "genre": "M",
+    "nom": "LEFEBVRE",
+    "prenom": "Grégory"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:38:32",
+    "genre": "M",
+    "nom": "FOSSE",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:36:06",
+    "genre": "M",
+    "nom": "VIGOUROUX",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:37:51",
+    "genre": "M",
+    "nom": "BOISSON",
+    "prenom": "Anthony"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:50:45",
+    "genre": "M",
+    "nom": "MARX",
+    "prenom": "Kevin"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:20:40",
+    "genre": "M",
+    "nom": "COUSIN",
+    "prenom": "Mathieu"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:56:32",
+    "genre": "M",
+    "nom": "SABY",
+    "prenom": "Mickaël"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:49:38",
+    "genre": "M",
+    "nom": "JEZEQUEL",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:49:35",
+    "genre": "M",
+    "nom": "RENAUD",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:18:28",
+    "genre": "M",
+    "nom": "BOIVIN",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:26:23",
+    "genre": "M",
+    "nom": "PACAUD",
+    "prenom": "Francis"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:22:30",
+    "genre": "M",
+    "nom": "LAVAL",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:58:26",
+    "genre": "M",
+    "nom": "CHEREAU",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:59:47",
+    "genre": "M",
+    "nom": "SEGUIN",
+    "prenom": "Alexis"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:00:33",
+    "genre": "M",
+    "nom": "BARTH",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:22:15",
+    "genre": "M",
+    "nom": "GAUTHIER",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:01:15",
+    "genre": "M",
+    "nom": "MALET",
+    "prenom": "Pierre"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:54:10",
+    "genre": "M",
+    "nom": "EYRAUD",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:58:48",
+    "genre": "M",
+    "nom": "CHOLLET",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:49:09",
+    "genre": "M",
+    "nom": "GACHET",
+    "prenom": "Benoît"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:52:16",
+    "genre": "M",
+    "nom": "JESTIN",
+    "prenom": "Charles"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:36:34",
+    "genre": "M",
+    "nom": "MORA",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:11:32",
+    "genre": "M",
+    "nom": "BOSSARD",
+    "prenom": "Antoine"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:59:25",
+    "genre": "M",
+    "nom": "DECROIX",
+    "prenom": "Anthony"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:53:40",
+    "genre": "M",
+    "nom": "RIEU",
+    "prenom": "Maurice"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:56:25",
+    "genre": "M",
+    "nom": "MIGNON",
+    "prenom": "Benjamin"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:32:34",
+    "genre": "M",
+    "nom": "PERRAUD",
+    "prenom": "Joseph"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:42:51",
+    "genre": "M",
+    "nom": "DASSONVILLE",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:56:31",
+    "genre": "M",
+    "nom": "HUET",
+    "prenom": "Eric"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:04:43",
+    "genre": "M",
+    "nom": "THOUVENIN",
+    "prenom": "Frédéric"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:53:26",
+    "genre": "M",
+    "nom": "GABORIT",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:27:30",
+    "genre": "M",
+    "nom": "GOBERT",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:34:46",
+    "genre": "M",
+    "nom": "BENHAMOU",
+    "prenom": "Mickaël"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:48:33",
+    "genre": "M",
+    "nom": "BOUTON",
+    "prenom": "André"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:53:44",
+    "genre": "M",
+    "nom": "TOUATI",
+    "prenom": "Joseph"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:21:14",
+    "genre": "M",
+    "nom": "MARTI",
+    "prenom": "Ludovic"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:34:18",
+    "genre": "M",
+    "nom": "LANGEVIN",
+    "prenom": "Jean-marie"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:29:34",
+    "genre": "M",
+    "nom": "BENOIST",
+    "prenom": "Jean-françois"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:48:02",
+    "genre": "M",
+    "nom": "ORTIZ",
+    "prenom": "Thierry"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:31:46",
+    "genre": "M",
+    "nom": "LAPEYRE",
+    "prenom": "Grégory"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:57:33",
+    "genre": "M",
+    "nom": "MOMO",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:38:44",
+    "genre": "M",
+    "nom": "HOUSSIN",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:45:33",
+    "genre": "M",
+    "nom": "SUEUR",
+    "prenom": "Arnaud"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:32:04",
+    "genre": "M",
+    "nom": "ALLAIS",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:00:43",
+    "genre": "M",
+    "nom": "GALY",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:47:07",
+    "genre": "M",
+    "nom": "MUNOZ",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:55:45",
+    "genre": "M",
+    "nom": "BOUTRY",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:22:25",
+    "genre": "M",
+    "nom": "DUC",
+    "prenom": "Richard"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:26:57",
+    "genre": "M",
+    "nom": "BERTHET",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:24:35",
+    "genre": "M",
+    "nom": "COCHARD",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:10:21",
+    "genre": "M",
+    "nom": "PERRAULT",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:50:42",
+    "genre": "M",
+    "nom": "AUTRET",
+    "prenom": "Jérémy"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:02:05",
+    "genre": "M",
+    "nom": "AUGE",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:40:32",
+    "genre": "M",
+    "nom": "CHAUVET",
+    "prenom": "Gilbert"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:26:01",
+    "genre": "M",
+    "nom": "BO",
+    "prenom": "Clément"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:04:12",
+    "genre": "M",
+    "nom": "BARDON",
+    "prenom": "Guy"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:38:34",
+    "genre": "M",
+    "nom": "GALLAND",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:33:20",
+    "genre": "M",
+    "nom": "FAVREAU",
+    "prenom": "André"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:34:23",
+    "genre": "M",
+    "nom": "BAUDOIN",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:46:03",
+    "genre": "M",
+    "nom": "CRESPIN",
+    "prenom": "Frédéric"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:35:45",
+    "genre": "M",
+    "nom": "PAOLI",
+    "prenom": "Maxime"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:48:04",
+    "genre": "M",
+    "nom": "FEVRIER",
+    "prenom": "Bruno"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:13:13",
+    "genre": "M",
+    "nom": "COTTE",
+    "prenom": "Florian"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:12:47",
+    "genre": "M",
+    "nom": "FROGER",
+    "prenom": "Olivier"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:24:44",
+    "genre": "M",
+    "nom": "PRADEL",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:28:14",
+    "genre": "M",
+    "nom": "CHAPRON",
+    "prenom": "Yves"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:45:28",
+    "genre": "M",
+    "nom": "BLANCHET",
+    "prenom": "Thierry"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:36:49",
+    "genre": "M",
+    "nom": "PINEL",
+    "prenom": "Joseph"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:04:46",
+    "genre": "M",
+    "nom": "GALLEN",
+    "prenom": "Eric"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:59:37",
+    "genre": "M",
+    "nom": "PERES",
+    "prenom": "Anthony"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:39:54",
+    "genre": "M",
+    "nom": "LABROUSSE",
+    "prenom": "Bernard"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:11:29",
+    "genre": "M",
+    "nom": "LANGLAIS",
+    "prenom": "Grégory"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:31:34",
+    "genre": "M",
+    "nom": "GRIMAUD",
+    "prenom": "Cyril"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:59:08",
+    "genre": "M",
+    "nom": "PIERRON",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:32:55",
+    "genre": "M",
+    "nom": "VINET",
+    "prenom": "Jacques"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:44:09",
+    "genre": "M",
+    "nom": "NICOL",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:56:44",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Benoît"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:06:36",
+    "genre": "M",
+    "nom": "PINON",
+    "prenom": "Loïc"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:46:29",
+    "genre": "M",
+    "nom": "DURIEZ",
+    "prenom": "Joël"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:57:57",
+    "genre": "M",
+    "nom": "JACQUEMIN",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:45:38",
+    "genre": "M",
+    "nom": "DASSONVILLE",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:17:05",
+    "genre": "M",
+    "nom": "JUAN",
+    "prenom": "Arnaud"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:36:30",
+    "genre": "M",
+    "nom": "GODART",
+    "prenom": "Marcel"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:16:31",
+    "genre": "M",
+    "nom": "VALLON",
+    "prenom": "André"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:48:10",
+    "genre": "M",
+    "nom": "MESTRE",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:04:24",
+    "genre": "M",
+    "nom": "VASSEUR",
+    "prenom": "Adrien"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:19:31",
+    "genre": "M",
+    "nom": "CHEREAU",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:57:37",
+    "genre": "M",
+    "nom": "BASTIEN",
+    "prenom": "Guillaume"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:13:28",
+    "genre": "M",
+    "nom": "VERNET",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:33:57",
+    "genre": "M",
+    "nom": "GUILLET",
+    "prenom": "Arnaud"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:14",
+    "genre": "M",
+    "nom": "RUELLE",
+    "prenom": "Didier"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:14:31",
+    "genre": "M",
+    "nom": "CARPENTIER",
+    "prenom": "Jean-paul"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:15:28",
+    "genre": "M",
+    "nom": "ARNAULT",
+    "prenom": "Mickaël"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:00:08",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:49:23",
+    "genre": "M",
+    "nom": "BOUTEILLE",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:29:22",
+    "genre": "M",
+    "nom": "PIGNON",
+    "prenom": "Mathieu"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:27:56",
+    "genre": "M",
+    "nom": "CARO",
+    "prenom": "Anthony"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:13:24",
+    "genre": "M",
+    "nom": "DAVAL",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:35:51",
+    "genre": "M",
+    "nom": "NOURY",
+    "prenom": "Frédéric"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:38:30",
+    "genre": "M",
+    "nom": "BLANDIN",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:15:30",
+    "genre": "M",
+    "nom": "CHAUVEAU",
+    "prenom": "Stéphane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:58:08",
+    "genre": "M",
+    "nom": "WOLFF",
+    "prenom": "Gilbert"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:44:40",
+    "genre": "M",
+    "nom": "GAUTHERON",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:55:11",
+    "genre": "M",
+    "nom": "GEORGE",
+    "prenom": "Jean-luc"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:48:24",
+    "genre": "M",
+    "nom": "HEBERT",
+    "prenom": "Dominique"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:53:30",
+    "genre": "M",
+    "nom": "PRIGENT",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:08:44",
+    "genre": "M",
+    "nom": "ALLAIN",
+    "prenom": "Cédric"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:09:05",
+    "genre": "M",
+    "nom": "LECLERCQ",
+    "prenom": "Lionel"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:40:05",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Lucien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:19:53",
+    "genre": "M",
+    "nom": "CARRERE",
+    "prenom": "Jean-claude"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:43:04",
+    "genre": "M",
+    "nom": "COMTE",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:25:12",
+    "genre": "M",
+    "nom": "WIART",
+    "prenom": "Lionel"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:42:56",
+    "genre": "M",
+    "nom": "BARRE",
+    "prenom": "Thomas"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:07:12",
+    "genre": "M",
+    "nom": "THOUVENIN",
+    "prenom": "Damien"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:56:17",
+    "genre": "M",
+    "nom": "PERNOT",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:25:40",
+    "genre": "M",
+    "nom": "SABY",
+    "prenom": "Clément"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:39:24",
+    "genre": "M",
+    "nom": "BERNARD",
+    "prenom": "Cyril"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:53:08",
+    "genre": "M",
+    "nom": "GUIOT",
+    "prenom": "Lionel"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:55:42",
+    "genre": "M",
+    "nom": "DEJARDIN",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:13:17",
+    "genre": "M",
+    "nom": "PICHOT",
+    "prenom": "Gilbert"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:54:34",
+    "genre": "M",
+    "nom": "ROUSSEAU",
+    "prenom": "Jérémy"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:34:38",
+    "genre": "M",
+    "nom": "GONNET",
+    "prenom": "Eric"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:16:19",
+    "genre": "M",
+    "nom": "ORTIZ",
+    "prenom": "Benjamin"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:44:36",
+    "genre": "M",
+    "nom": "CLAVIER",
+    "prenom": "Nicolas"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:29:17",
+    "genre": "M",
+    "nom": "GEORGE",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:38:05",
+    "genre": "M",
+    "nom": "BERARD",
+    "prenom": "Raymond"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:05:17",
+    "genre": "M",
+    "nom": "JAMES",
+    "prenom": "Pierre"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:16:48",
+    "genre": "M",
+    "nom": "COUDERT",
+    "prenom": "Paul"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:06:52",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Sylvain"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:58:35",
+    "genre": "M",
+    "nom": "POTEL",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:10:54",
+    "genre": "M",
+    "nom": "FAVRE",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:40:05",
+    "genre": "M",
+    "nom": "DURIEUX",
+    "prenom": "Jean-pierre"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:03:04",
+    "genre": "M",
+    "nom": "KOHLER",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:22:55",
+    "genre": "M",
+    "nom": "BRASSEUR",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:30:31",
+    "genre": "M",
+    "nom": "BEAUGRAND",
+    "prenom": "Jonathan"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:25:32",
+    "genre": "M",
+    "nom": "DUVAL",
+    "prenom": "Benjamin"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:20:48",
+    "genre": "M",
+    "nom": "GALLO",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:40:48",
+    "genre": "M",
+    "nom": "DECLERCQ",
+    "prenom": "Francis"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:31:22",
+    "genre": "M",
+    "nom": "RAMON",
+    "prenom": "Alexandre"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:35:50",
+    "genre": "M",
+    "nom": "GRANGE",
+    "prenom": "Patrice"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:05:01",
+    "genre": "M",
+    "nom": "GRANIER",
+    "prenom": "Paul"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:10:50",
+    "genre": "M",
+    "nom": "VILLETTE",
+    "prenom": "Jonathan"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:02:13",
+    "genre": "M",
+    "nom": "LETELLIER",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:42:26",
+    "genre": "M",
+    "nom": "MAES",
+    "prenom": "Jonathan"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:13:30",
+    "genre": "M",
+    "nom": "CADOT",
+    "prenom": "Michel"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:50:49",
+    "genre": "M",
+    "nom": "GRONDIN",
+    "prenom": "Maxime"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:43:10",
+    "genre": "M",
+    "nom": "WAGNER",
+    "prenom": "Pierre"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:49:29",
+    "genre": "M",
+    "nom": "DELALANDE",
+    "prenom": "Nicolas"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:55:23",
+    "genre": "M",
+    "nom": "CHAPUIS",
+    "prenom": "Patrick"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:34:48",
+    "genre": "M",
+    "nom": "LELEU",
+    "prenom": "Julien"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:12:59",
+    "genre": "M",
+    "nom": "FOURCADE",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:02:12",
+    "genre": "M",
+    "nom": "CHAMBON",
+    "prenom": "Bernard"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:32:19",
+    "genre": "M",
+    "nom": "GONTIER",
+    "prenom": "Henri"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:17:39",
+    "genre": "M",
+    "nom": "DUBUS",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:03:19",
+    "genre": "M",
+    "nom": "LEONARD",
+    "prenom": "Fabien"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:36:25",
+    "genre": "M",
+    "nom": "LAURENT",
+    "prenom": "Paul"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:00:29",
+    "genre": "M",
+    "nom": "LE",
+    "prenom": "Xavier"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:02:49",
+    "genre": "M",
+    "nom": "LEBEL",
+    "prenom": "Philippe"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:24:40",
+    "genre": "M",
+    "nom": "BISSON",
+    "prenom": "Jean-michel"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:19:24",
+    "genre": "M",
+    "nom": "CHAUVEL",
+    "prenom": "Franck"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:05:09",
+    "genre": "M",
+    "nom": "CROS",
+    "prenom": "Emmanuel"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:35:14",
+    "genre": "M",
+    "nom": "CHASSAGNE",
+    "prenom": "Thomas"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:58:57",
+    "genre": "M",
+    "nom": "LAFARGE",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:41:39",
+    "genre": "M",
+    "nom": "PELLET",
+    "prenom": "Mathieu"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:33:20",
+    "genre": "M",
+    "nom": "CORDONNIER",
+    "prenom": "Jean"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:26:17",
+    "genre": "M",
+    "nom": "FERRON",
+    "prenom": "Christophe"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:55:45",
+    "genre": "M",
+    "nom": "HUMEAU",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:11:51",
+    "genre": "M",
+    "nom": "SANTONI",
+    "prenom": "Jérôme"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:20:45",
+    "genre": "M",
+    "nom": "DELORME",
+    "prenom": "Jean-paul"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:26:54",
+    "genre": "M",
+    "nom": "MARQUE",
+    "prenom": "Vincent"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:21:55",
+    "genre": "M",
+    "nom": "LECA",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:47:16",
+    "genre": "M",
+    "nom": "CHIRON",
+    "prenom": "Charles"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:26:58",
+    "genre": "M",
+    "nom": "THERON",
+    "prenom": "Emile"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:08:28",
+    "genre": "M",
+    "nom": "PICOT",
+    "prenom": "Paul"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:21:16",
+    "genre": "M",
+    "nom": "BROSSARD",
+    "prenom": "Maxime"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:40:19",
+    "genre": "M",
+    "nom": "ROULET",
+    "prenom": "Serge"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:50:16",
+    "genre": "M",
+    "nom": "FLEURY",
+    "prenom": "Denis"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:03:33",
+    "genre": "M",
+    "nom": "MONIN",
+    "prenom": "Albert"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:02:41",
+    "genre": "M",
+    "nom": "NEDELEC",
+    "prenom": "Christian"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:24:41",
+    "genre": "M",
+    "nom": "GUERINEAU",
+    "prenom": "Marc"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:14:35",
+    "genre": "M",
+    "nom": "CABOT",
+    "prenom": "Patrick"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:02:11",
+    "genre": "M",
+    "nom": "BRICOUT",
+    "prenom": "Hervé"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:20:39",
+    "genre": "M",
+    "nom": "MENARD",
+    "prenom": "Alain"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:41:38",
+    "genre": "M",
+    "nom": "LANG",
+    "prenom": "Arnaud"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:21:31",
+    "genre": "M",
+    "nom": "DELAUNAY",
+    "prenom": "René"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:06:30",
+    "genre": "M",
+    "nom": "PANNETIER",
+    "prenom": "David"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:33:07",
+    "genre": "M",
+    "nom": "PINEAU",
+    "prenom": "Gilles"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:17:43",
+    "genre": "M",
+    "nom": "DUBOST",
+    "prenom": "Patrice"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:42:02",
+    "genre": "M",
+    "nom": "THIRIET",
+    "prenom": "Robert"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:07:03",
+    "genre": "M",
+    "nom": "HENRIOT",
+    "prenom": "Fabrice"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:59:59",
+    "genre": "M",
+    "nom": "REYMOND",
+    "prenom": "Daniel"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:04:30",
+    "genre": "M",
+    "nom": "GUILLON",
+    "prenom": "Roland"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:51:27",
+    "genre": "F",
+    "nom": "LONG",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:50:02",
+    "genre": "F",
+    "nom": "COUTURIER",
+    "prenom": "Julia"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:33:05",
+    "genre": "F",
+    "nom": "VIGNON",
+    "prenom": "Justine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:01:05",
+    "genre": "F",
+    "nom": "JACQUES",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:04:38",
+    "genre": "F",
+    "nom": "BALLAND",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:53:43",
+    "genre": "F",
+    "nom": "GAZEAU",
+    "prenom": "Maeva"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:28:46",
+    "genre": "F",
+    "nom": "BOBO",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:46:58",
+    "genre": "F",
+    "nom": "ORTEGA",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:34:52",
+    "genre": "F",
+    "nom": "MATHEY",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:15:25",
+    "genre": "F",
+    "nom": "BAYLE",
+    "prenom": "Lola"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:09:27",
+    "genre": "F",
+    "nom": "LECUYER",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:57:58",
+    "genre": "F",
+    "nom": "LECLERCQ",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:19:50",
+    "genre": "F",
+    "nom": "GEORGE",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:34:08",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Julia"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:38:02",
+    "genre": "F",
+    "nom": "BERNARD",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:04:49",
+    "genre": "F",
+    "nom": "BERAUD",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:59:29",
+    "genre": "F",
+    "nom": "NEVEU",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:00:05",
+    "genre": "F",
+    "nom": "GRANGE",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:11:35",
+    "genre": "F",
+    "nom": "GRIGNON",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:30:02",
+    "genre": "F",
+    "nom": "GILLOT",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:28:20",
+    "genre": "F",
+    "nom": "GEORGE",
+    "prenom": "Celia"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:30:20",
+    "genre": "F",
+    "nom": "BERTRAND",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:14:03",
+    "genre": "F",
+    "nom": "BORDIER",
+    "prenom": "Lou"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:22:34",
+    "genre": "F",
+    "nom": "CHATELAIN",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:57:44",
+    "genre": "F",
+    "nom": "FORET",
+    "prenom": "Clarisse"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:12:32",
+    "genre": "F",
+    "nom": "FLAMENT",
+    "prenom": "Noemie"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:35:51",
+    "genre": "F",
+    "nom": "ESCOFFIER",
+    "prenom": "Julie"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:31:45",
+    "genre": "F",
+    "nom": "FOULON",
+    "prenom": "Melina"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:23:23",
+    "genre": "F",
+    "nom": "PINARD",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:48:32",
+    "genre": "F",
+    "nom": "GAMBIER",
+    "prenom": "Louna"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:39:38",
+    "genre": "F",
+    "nom": "CHAPELLE",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:37:59",
+    "genre": "F",
+    "nom": "SEGURA",
+    "prenom": "Coline"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:53:43",
+    "genre": "F",
+    "nom": "SENE",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:21:14",
+    "genre": "F",
+    "nom": "GILLET",
+    "prenom": "Claire"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:01:35",
+    "genre": "F",
+    "nom": "PIRIOU",
+    "prenom": "Lise"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:46:59",
+    "genre": "F",
+    "nom": "BARTHE",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:51:59",
+    "genre": "F",
+    "nom": "CLAVEL",
+    "prenom": "Elsa"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:16:15",
+    "genre": "F",
+    "nom": "PONCET",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:12:56",
+    "genre": "F",
+    "nom": "ORTIZ",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:15:39",
+    "genre": "F",
+    "nom": "DURANT",
+    "prenom": "Justine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:08:54",
+    "genre": "F",
+    "nom": "MOURET",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:52:38",
+    "genre": "F",
+    "nom": "BONNOT",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:06:57",
+    "genre": "F",
+    "nom": "MATHIS",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:27:33",
+    "genre": "F",
+    "nom": "PAPON",
+    "prenom": "Manon"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:53:07",
+    "genre": "F",
+    "nom": "GODET",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:50:52",
+    "genre": "F",
+    "nom": "PAJOT",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:44:12",
+    "genre": "F",
+    "nom": "POLO",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:43:49",
+    "genre": "F",
+    "nom": "GRAFF",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:12:37",
+    "genre": "F",
+    "nom": "SALLE",
+    "prenom": "Margot"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:29:07",
+    "genre": "F",
+    "nom": "CHABANNE",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:02:19",
+    "genre": "F",
+    "nom": "MARECHAL",
+    "prenom": "Melissa"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:40:12",
+    "genre": "F",
+    "nom": "VALLEE",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:33:53",
+    "genre": "F",
+    "nom": "JEGOU",
+    "prenom": "Meline"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:24:50",
+    "genre": "F",
+    "nom": "CHABAUD",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:45:39",
+    "genre": "F",
+    "nom": "GUTIERREZ",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:38:24",
+    "genre": "F",
+    "nom": "CHABAUD",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:01:31",
+    "genre": "F",
+    "nom": "BLOUIN",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:57:06",
+    "genre": "F",
+    "nom": "BEAULIEU",
+    "prenom": "Lea"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:16:32",
+    "genre": "F",
+    "nom": "BLIN",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:58:15",
+    "genre": "F",
+    "nom": "NGUYEN",
+    "prenom": "Claire"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:41:20",
+    "genre": "F",
+    "nom": "ROCH",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:46:05",
+    "genre": "F",
+    "nom": "ADAM",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:41:21",
+    "genre": "F",
+    "nom": "BROCHARD",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:07:54",
+    "genre": "F",
+    "nom": "BAUDIN",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:35:49",
+    "genre": "F",
+    "nom": "SEITE",
+    "prenom": "Adele"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:17:52",
+    "genre": "F",
+    "nom": "PROVOST",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:28:19",
+    "genre": "F",
+    "nom": "POTIN",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:05:39",
+    "genre": "F",
+    "nom": "NEUVILLE",
+    "prenom": "Noemie"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:26:15",
+    "genre": "F",
+    "nom": "PASQUIER",
+    "prenom": "Clarisse"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:42:27",
+    "genre": "F",
+    "nom": "VAUTRIN",
+    "prenom": "Salome"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:18:49",
+    "genre": "F",
+    "nom": "CHATELET",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:26:55",
+    "genre": "F",
+    "nom": "LACOSTE",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:07:01",
+    "genre": "F",
+    "nom": "LA",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:13:01",
+    "genre": "F",
+    "nom": "CALVET",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:28:57",
+    "genre": "F",
+    "nom": "BERNET",
+    "prenom": "Sofia"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:58:23",
+    "genre": "F",
+    "nom": "LO",
+    "prenom": "Elena"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:06:05",
+    "genre": "F",
+    "nom": "GIBERT",
+    "prenom": "Laurine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:25:35",
+    "genre": "F",
+    "nom": "RIBOT",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:30:32",
+    "genre": "F",
+    "nom": "CHAUVET",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:25:30",
+    "genre": "F",
+    "nom": "BLAIS",
+    "prenom": "Andrea"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:22:55",
+    "genre": "F",
+    "nom": "LAURENT",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:07:43",
+    "genre": "F",
+    "nom": "MARTI",
+    "prenom": "Yasmine"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:49:27",
+    "genre": "F",
+    "nom": "TISSIER",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:39:23",
+    "genre": "F",
+    "nom": "MARIN",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:57:52",
+    "genre": "F",
+    "nom": "GARIN",
+    "prenom": "Amelie"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:33:26",
+    "genre": "F",
+    "nom": "PHILIPPE",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:10:09",
+    "genre": "F",
+    "nom": "VANNIER",
+    "prenom": "Noemie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:29:37",
+    "genre": "F",
+    "nom": "PASCAL",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:28:52",
+    "genre": "F",
+    "nom": "DIETRICH",
+    "prenom": "Agathe"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:15:43",
+    "genre": "F",
+    "nom": "BACHELIER",
+    "prenom": "Ines"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:24:53",
+    "genre": "F",
+    "nom": "DELMAS",
+    "prenom": "Eva"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:10:31",
+    "genre": "F",
+    "nom": "POULAIN",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:36:27",
+    "genre": "F",
+    "nom": "BETTON",
+    "prenom": "Amandine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:21:20",
+    "genre": "F",
+    "nom": "BAUDUIN",
+    "prenom": "Ines"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:57:52",
+    "genre": "F",
+    "nom": "GONTHIER",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:48:42",
+    "genre": "F",
+    "nom": "FERRIER",
+    "prenom": "Melina"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:31",
+    "genre": "F",
+    "nom": "CARTIER",
+    "prenom": "Clara"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:27:37",
+    "genre": "F",
+    "nom": "LUC",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:05:35",
+    "genre": "F",
+    "nom": "ADAM",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:48:16",
+    "genre": "F",
+    "nom": "CARLE",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:15:34",
+    "genre": "F",
+    "nom": "BERTHIER",
+    "prenom": "Eva"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:55:58",
+    "genre": "F",
+    "nom": "DAUPHIN",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:57:57",
+    "genre": "F",
+    "nom": "FAYARD",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:44:36",
+    "genre": "F",
+    "nom": "GUIOT",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:56:25",
+    "genre": "F",
+    "nom": "ROUGIER",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:16:44",
+    "genre": "F",
+    "nom": "GILLOT",
+    "prenom": "Louna"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:41:15",
+    "genre": "F",
+    "nom": "DE",
+    "prenom": "Noemie"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:35:44",
+    "genre": "F",
+    "nom": "DUCOS",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:28:57",
+    "genre": "F",
+    "nom": "BRION",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:16:26",
+    "genre": "F",
+    "nom": "BIZET",
+    "prenom": "Sarah"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:19:28",
+    "genre": "F",
+    "nom": "KREMER",
+    "prenom": "Lea"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:00:19",
+    "genre": "F",
+    "nom": "MEYER",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:43:15",
+    "genre": "F",
+    "nom": "ROUX",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:52:41",
+    "genre": "F",
+    "nom": "SEGURA",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:50:48",
+    "genre": "F",
+    "nom": "DIOT",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:28:06",
+    "genre": "F",
+    "nom": "ROUSSEL",
+    "prenom": "Claire"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:03:35",
+    "genre": "F",
+    "nom": "CORNET",
+    "prenom": "Yasmine"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:23:15",
+    "genre": "F",
+    "nom": "NEUVILLE",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:40:46",
+    "genre": "F",
+    "nom": "VAUTRIN",
+    "prenom": "Meline"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:37:50",
+    "genre": "F",
+    "nom": "CAMUS",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:38:11",
+    "genre": "F",
+    "nom": "NGUYEN",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:16:24",
+    "genre": "F",
+    "nom": "CORDIER",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:06:44",
+    "genre": "F",
+    "nom": "LAFARGUE",
+    "prenom": "Lucie"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:49:25",
+    "genre": "F",
+    "nom": "CLAIR",
+    "prenom": "Coline"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:50:47",
+    "genre": "F",
+    "nom": "GUINOT",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:21:31",
+    "genre": "F",
+    "nom": "DUBOS",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:16:16",
+    "genre": "F",
+    "nom": "HERBIN",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:51:53",
+    "genre": "F",
+    "nom": "HUCHET",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:24:27",
+    "genre": "F",
+    "nom": "SOUCHON",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:08:48",
+    "genre": "F",
+    "nom": "GAUTHIER",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:36:29",
+    "genre": "F",
+    "nom": "FORET",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:47:10",
+    "genre": "F",
+    "nom": "GUILLOUX",
+    "prenom": "Lola"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:25:06",
+    "genre": "F",
+    "nom": "DOUBLET",
+    "prenom": "Flavie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:19:26",
+    "genre": "F",
+    "nom": "MIGNOT",
+    "prenom": "Melissa"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:25:33",
+    "genre": "F",
+    "nom": "POIROT",
+    "prenom": "Alicia"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:20:17",
+    "genre": "F",
+    "nom": "CHRETIEN",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:38:02",
+    "genre": "F",
+    "nom": "LEPRETRE",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:52:42",
+    "genre": "F",
+    "nom": "MALET",
+    "prenom": "Zoe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:05:17",
+    "genre": "F",
+    "nom": "JOUBERT",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:44:35",
+    "genre": "F",
+    "nom": "PRUDHOMME",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:11",
+    "genre": "F",
+    "nom": "MANGIN",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:35:50",
+    "genre": "F",
+    "nom": "ESCOFFIER",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:15:27",
+    "genre": "F",
+    "nom": "LANGLOIS",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:07:40",
+    "genre": "F",
+    "nom": "PRUNIER",
+    "prenom": "Charlotte"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:05:40",
+    "genre": "F",
+    "nom": "BERNE",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:20:31",
+    "genre": "F",
+    "nom": "MONTEIRO",
+    "prenom": "Charlotte"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:17:45",
+    "genre": "F",
+    "nom": "BOREL",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:30:22",
+    "genre": "F",
+    "nom": "GIL",
+    "prenom": "Heloise"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:54:29",
+    "genre": "F",
+    "nom": "HUYNH",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:36:27",
+    "genre": "F",
+    "nom": "LAMOTTE",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:22:58",
+    "genre": "F",
+    "nom": "PAPON",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:17:28",
+    "genre": "F",
+    "nom": "GEOFFROY",
+    "prenom": "Charlotte"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:22:58",
+    "genre": "F",
+    "nom": "COUDRAY",
+    "prenom": "Melina"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:30:10",
+    "genre": "F",
+    "nom": "SANTOS",
+    "prenom": "Margot"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:12:33",
+    "genre": "F",
+    "nom": "GIL",
+    "prenom": "Margot"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:39:22",
+    "genre": "F",
+    "nom": "BLANCHARD",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:37:19",
+    "genre": "F",
+    "nom": "PIRES",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:19:47",
+    "genre": "F",
+    "nom": "COLAS",
+    "prenom": "Cassandra"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:02:56",
+    "genre": "F",
+    "nom": "WEISS",
+    "prenom": "Louise"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:56:55",
+    "genre": "F",
+    "nom": "FERRARI",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:19:52",
+    "genre": "F",
+    "nom": "LAFARGUE",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:40:44",
+    "genre": "F",
+    "nom": "BOUILLET",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:06:50",
+    "genre": "F",
+    "nom": "LAGADEC",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:55:25",
+    "genre": "F",
+    "nom": "GRIGNON",
+    "prenom": "Cassandra"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:11:26",
+    "genre": "F",
+    "nom": "BOUET",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:25:28",
+    "genre": "F",
+    "nom": "FERET",
+    "prenom": "Olivia"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:09:05",
+    "genre": "F",
+    "nom": "BOISSEAU",
+    "prenom": "Celia"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:44:48",
+    "genre": "F",
+    "nom": "GUILLOTIN",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:12:17",
+    "genre": "F",
+    "nom": "ROZE",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:33:51",
+    "genre": "F",
+    "nom": "RENAUDIN",
+    "prenom": "Cassandra"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:12:25",
+    "genre": "F",
+    "nom": "DUMORTIER",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:27:09",
+    "genre": "F",
+    "nom": "LAGRANGE",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:48",
+    "genre": "F",
+    "nom": "DANEL",
+    "prenom": "Ninon"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:52:53",
+    "genre": "F",
+    "nom": "BACHELIER",
+    "prenom": "Salome"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:20:56",
+    "genre": "F",
+    "nom": "DION",
+    "prenom": "Yasmine"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:58:01",
+    "genre": "F",
+    "nom": "BARTH",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:29:34",
+    "genre": "F",
+    "nom": "PONCET",
+    "prenom": "Adele"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:57:40",
+    "genre": "F",
+    "nom": "DESCAMPS",
+    "prenom": "Alicia"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:29",
+    "genre": "F",
+    "nom": "PORTAL",
+    "prenom": "Sarah"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:01:30",
+    "genre": "F",
+    "nom": "MARCHAL",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:10:09",
+    "genre": "F",
+    "nom": "GALLET",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:11:31",
+    "genre": "F",
+    "nom": "BERTHELOT",
+    "prenom": "Angelina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:18:11",
+    "genre": "F",
+    "nom": "BONNARD",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:45:39",
+    "genre": "F",
+    "nom": "SERRA",
+    "prenom": "Andrea"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:24:12",
+    "genre": "F",
+    "nom": "PERROT",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:27:14",
+    "genre": "F",
+    "nom": "GAUCHER",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:14:40",
+    "genre": "F",
+    "nom": "LELOUP",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:30:07",
+    "genre": "F",
+    "nom": "CLOUET",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:24:09",
+    "genre": "F",
+    "nom": "DELANOE",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:24:25",
+    "genre": "F",
+    "nom": "CHEVALLIER",
+    "prenom": "Maelys"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:13:42",
+    "genre": "F",
+    "nom": "GUILLAUME",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:34:55",
+    "genre": "F",
+    "nom": "GROSS",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:21:45",
+    "genre": "F",
+    "nom": "BARRA",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:59:46",
+    "genre": "F",
+    "nom": "GUY",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:44:30",
+    "genre": "F",
+    "nom": "MALLARD",
+    "prenom": "Alice"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:12:53",
+    "genre": "F",
+    "nom": "ROY",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:45:46",
+    "genre": "F",
+    "nom": "BEAULIEU",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:14:13",
+    "genre": "F",
+    "nom": "SIMOES",
+    "prenom": "Charlotte"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:38:20",
+    "genre": "F",
+    "nom": "POUVREAU",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:37:54",
+    "genre": "F",
+    "nom": "GUILLAUMIN",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:49:05",
+    "genre": "F",
+    "nom": "SILVESTRE",
+    "prenom": "Leonie"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:52:34",
+    "genre": "F",
+    "nom": "CATHALA",
+    "prenom": "Elsa"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:08",
+    "genre": "F",
+    "nom": "NIVET",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:08:45",
+    "genre": "F",
+    "nom": "BLOT",
+    "prenom": "Sarah"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:36:47",
+    "genre": "F",
+    "nom": "LEMAITRE",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:26:15",
+    "genre": "F",
+    "nom": "HENON",
+    "prenom": "Lise"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:49:54",
+    "genre": "F",
+    "nom": "PRADEL",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:46:01",
+    "genre": "F",
+    "nom": "BASSET",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:35:15",
+    "genre": "F",
+    "nom": "BLANCO",
+    "prenom": "Valentine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:58:36",
+    "genre": "F",
+    "nom": "ORY",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:31:37",
+    "genre": "F",
+    "nom": "FAUVEL",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:55:20",
+    "genre": "F",
+    "nom": "RAYMOND",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:53:16",
+    "genre": "F",
+    "nom": "BLOUIN",
+    "prenom": "Agathe"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:31:33",
+    "genre": "F",
+    "nom": "GAUCHER",
+    "prenom": "Julia"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:04:32",
+    "genre": "F",
+    "nom": "DUGAST",
+    "prenom": "Flavie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:49:17",
+    "genre": "F",
+    "nom": "LEBAS",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:58:13",
+    "genre": "F",
+    "nom": "MULOT",
+    "prenom": "Flavie"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:20:29",
+    "genre": "F",
+    "nom": "BABIN",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:18:50",
+    "genre": "F",
+    "nom": "BUISINE",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:14:01",
+    "genre": "F",
+    "nom": "BRASSART",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:38:58",
+    "genre": "F",
+    "nom": "BERNARDIN",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:46:55",
+    "genre": "F",
+    "nom": "LEMASSON",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:29:53",
+    "genre": "F",
+    "nom": "BILLON",
+    "prenom": "Sofia"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:20:59",
+    "genre": "F",
+    "nom": "DA",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:27:49",
+    "genre": "F",
+    "nom": "BERTHON",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:12:09",
+    "genre": "F",
+    "nom": "FUCHS",
+    "prenom": "Meline"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:56:48",
+    "genre": "F",
+    "nom": "GAMBIER",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:35:32",
+    "genre": "F",
+    "nom": "LERICHE",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:27:10",
+    "genre": "F",
+    "nom": "JOUVE",
+    "prenom": "Oceane"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:15:05",
+    "genre": "F",
+    "nom": "COCHET",
+    "prenom": "Amelie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:46:53",
+    "genre": "F",
+    "nom": "MARTINEAU",
+    "prenom": "Heloise"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:12:51",
+    "genre": "F",
+    "nom": "TALBOT",
+    "prenom": "Jade"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:02:48",
+    "genre": "F",
+    "nom": "CORTES",
+    "prenom": "Mathilde"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:39:42",
+    "genre": "F",
+    "nom": "TRAVERS",
+    "prenom": "Agathe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:18",
+    "genre": "F",
+    "nom": "GUINOT",
+    "prenom": "Amandine"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:40:37",
+    "genre": "F",
+    "nom": "ACHARD",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:16:58",
+    "genre": "F",
+    "nom": "CARLIER",
+    "prenom": "Lucie"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:11:02",
+    "genre": "F",
+    "nom": "FEUILLET",
+    "prenom": "Ninon"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:48:34",
+    "genre": "F",
+    "nom": "FAUCHEUX",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:56:41",
+    "genre": "F",
+    "nom": "MORIN",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:06",
+    "genre": "F",
+    "nom": "COLOMB",
+    "prenom": "Alicia"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:12:46",
+    "genre": "F",
+    "nom": "MARTEL",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:02:03",
+    "genre": "F",
+    "nom": "LEVESQUE",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:38:28",
+    "genre": "F",
+    "nom": "BOUCHET",
+    "prenom": "Pauline"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:15:29",
+    "genre": "F",
+    "nom": "GIRARDOT",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:17:23",
+    "genre": "F",
+    "nom": "GAZEAU",
+    "prenom": "Cassandra"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:14:47",
+    "genre": "F",
+    "nom": "GUEGUEN",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:45:49",
+    "genre": "F",
+    "nom": "MORIN",
+    "prenom": "Agathe"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:50:50",
+    "genre": "F",
+    "nom": "DERRIEN",
+    "prenom": "Amandine"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:05:42",
+    "genre": "F",
+    "nom": "GRIMALDI",
+    "prenom": "Clara"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:36:28",
+    "genre": "F",
+    "nom": "BELLIARD",
+    "prenom": "Camille"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:30:18",
+    "genre": "F",
+    "nom": "THEVENIN",
+    "prenom": "Laurine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:16:20",
+    "genre": "F",
+    "nom": "MOULIN",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:53:16",
+    "genre": "F",
+    "nom": "PEYRON",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:10:44",
+    "genre": "F",
+    "nom": "LEBLANC",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:19:47",
+    "genre": "F",
+    "nom": "RAIMBAULT",
+    "prenom": "Margot"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:17:10",
+    "genre": "F",
+    "nom": "BARDON",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:57:58",
+    "genre": "F",
+    "nom": "PIERRAT",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:43:32",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Zoe"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:40:05",
+    "genre": "F",
+    "nom": "PAULET",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:38:41",
+    "genre": "F",
+    "nom": "MAYER",
+    "prenom": "Lea"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:45:48",
+    "genre": "F",
+    "nom": "FEVRE",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:21:24",
+    "genre": "F",
+    "nom": "HUGOT",
+    "prenom": "Claire"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:12:52",
+    "genre": "F",
+    "nom": "JONCOUR",
+    "prenom": "Ninon"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:44:11",
+    "genre": "F",
+    "nom": "ROUANET",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:23:30",
+    "genre": "F",
+    "nom": "BOISSEAU",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:18:27",
+    "genre": "F",
+    "nom": "DUCASSE",
+    "prenom": "Noemie"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:00:33",
+    "genre": "F",
+    "nom": "DEROUET",
+    "prenom": "Morgane"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:18:28",
+    "genre": "F",
+    "nom": "METAIS",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:05",
+    "genre": "F",
+    "nom": "GOMES",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:10:45",
+    "genre": "F",
+    "nom": "JAMES",
+    "prenom": "Camille"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:18:12",
+    "genre": "F",
+    "nom": "MARTEL",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:26:33",
+    "genre": "F",
+    "nom": "GUILLEMAIN",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:04:58",
+    "genre": "F",
+    "nom": "ORTEGA",
+    "prenom": "Carla"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:19:49",
+    "genre": "F",
+    "nom": "DALLE",
+    "prenom": "Manon"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:27:44",
+    "genre": "F",
+    "nom": "MACE",
+    "prenom": "Maelys"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:46:53",
+    "genre": "F",
+    "nom": "FLAHAUT",
+    "prenom": "Justine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:21:42",
+    "genre": "F",
+    "nom": "BRASSEUR",
+    "prenom": "Clara"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:20:26",
+    "genre": "F",
+    "nom": "GRILLET",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:43:52",
+    "genre": "F",
+    "nom": "THERY",
+    "prenom": "Agathe"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:54:22",
+    "genre": "F",
+    "nom": "RICHAUD",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:38:04",
+    "genre": "F",
+    "nom": "DECLERCQ",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:06:32",
+    "genre": "F",
+    "nom": "ROUTIER",
+    "prenom": "Celia"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:24:23",
+    "genre": "F",
+    "nom": "LIEVRE",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:02:54",
+    "genre": "F",
+    "nom": "TIXIER",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:02:25",
+    "genre": "F",
+    "nom": "HUGOT",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:20:22",
+    "genre": "F",
+    "nom": "BONNEFOY",
+    "prenom": "Pauline"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:48:09",
+    "genre": "F",
+    "nom": "BOUSSEAU",
+    "prenom": "Olivia"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:05:45",
+    "genre": "F",
+    "nom": "BONNET",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:56:57",
+    "genre": "F",
+    "nom": "JESTIN",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:45:48",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:41:18",
+    "genre": "F",
+    "nom": "SCHWARTZ",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:58:56",
+    "genre": "F",
+    "nom": "ROUILLARD",
+    "prenom": "Alice"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:35:46",
+    "genre": "F",
+    "nom": "BECHET",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:25:05",
+    "genre": "F",
+    "nom": "MANCINI",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:29:32",
+    "genre": "F",
+    "nom": "BOURGES",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:24:45",
+    "genre": "F",
+    "nom": "GRONDIN",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:59:56",
+    "genre": "F",
+    "nom": "FERRIER",
+    "prenom": "Leonie"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:21:45",
+    "genre": "F",
+    "nom": "TARDIF",
+    "prenom": "Lea"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:20:33",
+    "genre": "F",
+    "nom": "QUINTIN",
+    "prenom": "Ninon"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:18:10",
+    "genre": "F",
+    "nom": "MARTINI",
+    "prenom": "Oceane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:56:42",
+    "genre": "F",
+    "nom": "CARPENTIER",
+    "prenom": "Lucie"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:40:27",
+    "genre": "F",
+    "nom": "CORTES",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:30:10",
+    "genre": "F",
+    "nom": "BERNIER",
+    "prenom": "Carla"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:42:23",
+    "genre": "F",
+    "nom": "PHAM",
+    "prenom": "Laurine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:11:27",
+    "genre": "F",
+    "nom": "BAILLET",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:01:26",
+    "genre": "F",
+    "nom": "ROMAN",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:51:11",
+    "genre": "F",
+    "nom": "RIVIERE",
+    "prenom": "Pauline"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:48:56",
+    "genre": "F",
+    "nom": "BASTIEN",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:51:40",
+    "genre": "F",
+    "nom": "DUJARDIN",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:26:50",
+    "genre": "F",
+    "nom": "DUPOUY",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:03",
+    "genre": "F",
+    "nom": "VANNIER",
+    "prenom": "Andrea"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:46:44",
+    "genre": "F",
+    "nom": "JACQUET",
+    "prenom": "Maelys"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:08:50",
+    "genre": "F",
+    "nom": "GESLIN",
+    "prenom": "Oceane"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:59:33",
+    "genre": "F",
+    "nom": "BORDE",
+    "prenom": "Cassandra"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:10:17",
+    "genre": "F",
+    "nom": "GRUEL",
+    "prenom": "Maelys"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:42:28",
+    "genre": "F",
+    "nom": "ORTEGA",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:40:17",
+    "genre": "F",
+    "nom": "BODET",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:01:35",
+    "genre": "F",
+    "nom": "GROLLEAU",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:28:31",
+    "genre": "F",
+    "nom": "SIMOES",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:18:54",
+    "genre": "F",
+    "nom": "DUCHESNE",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:55:25",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:38:05",
+    "genre": "F",
+    "nom": "ROTH",
+    "prenom": "Lisa"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:15:18",
+    "genre": "F",
+    "nom": "VERDIER",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:25:23",
+    "genre": "F",
+    "nom": "LECOINTE",
+    "prenom": "Zoe"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:30:24",
+    "genre": "F",
+    "nom": "DELPIERRE",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:54:50",
+    "genre": "F",
+    "nom": "BONHOMME",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:26:32",
+    "genre": "F",
+    "nom": "CADOT",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:26:43",
+    "genre": "F",
+    "nom": "GESLIN",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:50:11",
+    "genre": "F",
+    "nom": "BASSET",
+    "prenom": "Gabrielle"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:53:37",
+    "genre": "F",
+    "nom": "LAPIERRE",
+    "prenom": "Sara"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:50:15",
+    "genre": "F",
+    "nom": "BARRET",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:54:38",
+    "genre": "F",
+    "nom": "DOUAY",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:58:32",
+    "genre": "F",
+    "nom": "BILLARD",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:45:11",
+    "genre": "F",
+    "nom": "MARQUE",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:00:45",
+    "genre": "F",
+    "nom": "DUQUESNE",
+    "prenom": "Julie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:08:01",
+    "genre": "F",
+    "nom": "COSTA",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:38:51",
+    "genre": "F",
+    "nom": "VALETTE",
+    "prenom": "Clarisse"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:59:07",
+    "genre": "F",
+    "nom": "BECK",
+    "prenom": "Melissa"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:48:36",
+    "genre": "F",
+    "nom": "COPIN",
+    "prenom": "Camille"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:57:16",
+    "genre": "F",
+    "nom": "DAUPHIN",
+    "prenom": "Celia"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:33:49",
+    "genre": "F",
+    "nom": "VERGNAUD",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:22:10",
+    "genre": "F",
+    "nom": "LEHMANN",
+    "prenom": "Coline"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:03:11",
+    "genre": "F",
+    "nom": "LORIOT",
+    "prenom": "Maelys"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:28:21",
+    "genre": "F",
+    "nom": "PASCUAL",
+    "prenom": "Amelie"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:18:23",
+    "genre": "F",
+    "nom": "DELAUNAY",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:01:26",
+    "genre": "F",
+    "nom": "RODRIGUEZ",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:36:10",
+    "genre": "F",
+    "nom": "LAM",
+    "prenom": "Leonie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:15:53",
+    "genre": "F",
+    "nom": "PICHOT",
+    "prenom": "Maeva"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:35:48",
+    "genre": "F",
+    "nom": "MERLE",
+    "prenom": "Laurine"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:01:47",
+    "genre": "F",
+    "nom": "COMPAGNON",
+    "prenom": "Lola"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:33:19",
+    "genre": "F",
+    "nom": "MILLOT",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:10:26",
+    "genre": "F",
+    "nom": "ROSSI",
+    "prenom": "Yasmine"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:52",
+    "genre": "F",
+    "nom": "ROUSSEAU",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:30:26",
+    "genre": "F",
+    "nom": "LAM",
+    "prenom": "Julie"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:24:38",
+    "genre": "F",
+    "nom": "BARET",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:45:14",
+    "genre": "F",
+    "nom": "QUESNEL",
+    "prenom": "Mathilde"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:44:29",
+    "genre": "F",
+    "nom": "HERMAN",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:00:24",
+    "genre": "F",
+    "nom": "CHARLES",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:20:56",
+    "genre": "F",
+    "nom": "BONNET",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:43:07",
+    "genre": "F",
+    "nom": "CANET",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:23:18",
+    "genre": "F",
+    "nom": "MIGNOT",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:22:49",
+    "genre": "F",
+    "nom": "JEROME",
+    "prenom": "Zoe"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:38:36",
+    "genre": "F",
+    "nom": "DUCROS",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:00:53",
+    "genre": "F",
+    "nom": "RICHAUD",
+    "prenom": "Angelina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:47:01",
+    "genre": "F",
+    "nom": "HUCHET",
+    "prenom": "Louise"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:56:27",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Julia"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:22:32",
+    "genre": "F",
+    "nom": "BUNEL",
+    "prenom": "Yasmine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "02:37:48",
+    "genre": "F",
+    "nom": "FOURRIER",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:44:33",
+    "genre": "F",
+    "nom": "MARY",
+    "prenom": "Lena"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:03:39",
+    "genre": "F",
+    "nom": "CHARLOT",
+    "prenom": "Coline"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:38:39",
+    "genre": "F",
+    "nom": "FORESTIER",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:57:43",
+    "genre": "F",
+    "nom": "DAVID",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:11:12",
+    "genre": "F",
+    "nom": "RENAUD",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:34:40",
+    "genre": "F",
+    "nom": "FOURNET",
+    "prenom": "Lina"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:14:44",
+    "genre": "F",
+    "nom": "MAROT",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:28:23",
+    "genre": "F",
+    "nom": "ROUSSEAU",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:11:55",
+    "genre": "F",
+    "nom": "BENOIST",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:20:31",
+    "genre": "F",
+    "nom": "MEVEL",
+    "prenom": "Ninon"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:28:27",
+    "genre": "F",
+    "nom": "GRENIER",
+    "prenom": "Olivia"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:00:55",
+    "genre": "F",
+    "nom": "PILLET",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:09:21",
+    "genre": "F",
+    "nom": "MOMO",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:59:34",
+    "genre": "F",
+    "nom": "GUERARD",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:28:53",
+    "genre": "F",
+    "nom": "GICQUEL",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:39:44",
+    "genre": "F",
+    "nom": "BLOUIN",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:34:04",
+    "genre": "F",
+    "nom": "TALON",
+    "prenom": "Mathilde"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:58:34",
+    "genre": "F",
+    "nom": "HERMANN",
+    "prenom": "Zoe"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:18:02",
+    "genre": "F",
+    "nom": "DIDIER",
+    "prenom": "Nina"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:45:08",
+    "genre": "F",
+    "nom": "PANNETIER",
+    "prenom": "Flavie"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:59:02",
+    "genre": "F",
+    "nom": "JEANNOT",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:06:28",
+    "genre": "F",
+    "nom": "BARTHE",
+    "prenom": "Mathilde"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:34:46",
+    "genre": "F",
+    "nom": "GIROUD",
+    "prenom": "Eva"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:50:14",
+    "genre": "F",
+    "nom": "JUAN",
+    "prenom": "Leonie"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:36:48",
+    "genre": "F",
+    "nom": "LEFORT",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:12:25",
+    "genre": "F",
+    "nom": "VALETTE",
+    "prenom": "Elena"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:05:15",
+    "genre": "F",
+    "nom": "PARISOT",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:54:47",
+    "genre": "F",
+    "nom": "DUPRE",
+    "prenom": "Leane"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:41:05",
+    "genre": "F",
+    "nom": "SIMOES",
+    "prenom": "Amelie"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:30:52",
+    "genre": "F",
+    "nom": "SERVANT",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:22:52",
+    "genre": "F",
+    "nom": "BERAUD",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:06:57",
+    "genre": "F",
+    "nom": "FEVRE",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:15:25",
+    "genre": "F",
+    "nom": "MARTIN",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:01:33",
+    "genre": "F",
+    "nom": "PEYRON",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:56:18",
+    "genre": "F",
+    "nom": "GODART",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:08:38",
+    "genre": "F",
+    "nom": "THIBAUD",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:55:09",
+    "genre": "F",
+    "nom": "BLIN",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:06:26",
+    "genre": "F",
+    "nom": "GIRAULT",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:54:24",
+    "genre": "F",
+    "nom": "LAMBLIN",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:48:05",
+    "genre": "F",
+    "nom": "FOUCHE",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:03:38",
+    "genre": "F",
+    "nom": "MICHELET",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:04:21",
+    "genre": "F",
+    "nom": "LE",
+    "prenom": "Lou"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:03:34",
+    "genre": "F",
+    "nom": "CHARLIER",
+    "prenom": "Clara"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:54:52",
+    "genre": "F",
+    "nom": "PINET",
+    "prenom": "Anna"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:47:56",
+    "genre": "F",
+    "nom": "HERMAN",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:13:08",
+    "genre": "F",
+    "nom": "SAVARY",
+    "prenom": "Elise"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:20:22",
+    "genre": "F",
+    "nom": "GOUJON",
+    "prenom": "Juliette"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:38:19",
+    "genre": "F",
+    "nom": "CASANOVA",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:37:10",
+    "genre": "F",
+    "nom": "ROLLIN",
+    "prenom": "Andrea"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:20:56",
+    "genre": "F",
+    "nom": "GIRAULT",
+    "prenom": "Pauline"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:45:08",
+    "genre": "F",
+    "nom": "BERTHIER",
+    "prenom": "Cloe"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:01:23",
+    "genre": "F",
+    "nom": "JOUVE",
+    "prenom": "Alice"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:10:41",
+    "genre": "F",
+    "nom": "FORTIER",
+    "prenom": "Lou"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:42:23",
+    "genre": "F",
+    "nom": "CHESNEL",
+    "prenom": "Myriam"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:22:17",
+    "genre": "F",
+    "nom": "BUCHER",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:33:05",
+    "genre": "F",
+    "nom": "LION",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:40:17",
+    "genre": "F",
+    "nom": "CADET",
+    "prenom": "Ambre"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:29:37",
+    "genre": "F",
+    "nom": "VILLEMIN",
+    "prenom": "Celia"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:44:57",
+    "genre": "F",
+    "nom": "ROSE",
+    "prenom": "Amelie"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:55:59",
+    "genre": "F",
+    "nom": "VOISIN",
+    "prenom": "Solene"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:22:49",
+    "genre": "F",
+    "nom": "ROUANET",
+    "prenom": "Faustine"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:20:35",
+    "genre": "F",
+    "nom": "GARCIN",
+    "prenom": "Alice"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:35:18",
+    "genre": "F",
+    "nom": "JOURDAIN",
+    "prenom": "Emilie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:16:59",
+    "genre": "F",
+    "nom": "COLSON",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:16:04",
+    "genre": "F",
+    "nom": "GERARD",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:52:08",
+    "genre": "F",
+    "nom": "CHABOT",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M2",
+    "temps": "02:13:41",
+    "genre": "F",
+    "nom": "FERRER",
+    "prenom": "Lise"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:55:02",
+    "genre": "F",
+    "nom": "CAUVIN",
+    "prenom": "Louane"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:40:43",
+    "genre": "F",
+    "nom": "VIAUD",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:09:03",
+    "genre": "F",
+    "nom": "PERON",
+    "prenom": "Romane"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:55:46",
+    "genre": "F",
+    "nom": "PENOT",
+    "prenom": "Marion"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:40:37",
+    "genre": "F",
+    "nom": "SEITE",
+    "prenom": "Justine"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:23:52",
+    "genre": "F",
+    "nom": "ROUSSELLE",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:27:15",
+    "genre": "F",
+    "nom": "BOUTEILLER",
+    "prenom": "Flavie"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:58:13",
+    "genre": "F",
+    "nom": "RENAUX",
+    "prenom": "Lola"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:44:56",
+    "genre": "F",
+    "nom": "DUBOC",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:45:34",
+    "genre": "F",
+    "nom": "BARROIS",
+    "prenom": "Andrea"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:58:07",
+    "genre": "F",
+    "nom": "LOYER",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:06:45",
+    "genre": "F",
+    "nom": "RENAULT",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:57:14",
+    "genre": "F",
+    "nom": "JOSEPH",
+    "prenom": "Lana"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:33:35",
+    "genre": "F",
+    "nom": "CLEMENT",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:37:26",
+    "genre": "F",
+    "nom": "GIROUX",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:31:49",
+    "genre": "F",
+    "nom": "ROUGE",
+    "prenom": "Lea"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:18:36",
+    "genre": "F",
+    "nom": "TURPIN",
+    "prenom": "Chloe"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:58:21",
+    "genre": "F",
+    "nom": "LALANNE",
+    "prenom": "Laura"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:45:55",
+    "genre": "F",
+    "nom": "CADIOU",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:35:11",
+    "genre": "F",
+    "nom": "DUPIN",
+    "prenom": "Lily"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:58:59",
+    "genre": "F",
+    "nom": "SELLIER",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:00:08",
+    "genre": "F",
+    "nom": "LACOUR",
+    "prenom": "Elsa"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:34:10",
+    "genre": "F",
+    "nom": "BARRIERE",
+    "prenom": "Marine"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:33:28",
+    "genre": "F",
+    "nom": "CANU",
+    "prenom": "Maelle"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "02:37:30",
+    "genre": "F",
+    "nom": "SILVESTRE",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:15:17",
+    "genre": "F",
+    "nom": "DELACROIX",
+    "prenom": "Melissa"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:57:17",
+    "genre": "F",
+    "nom": "BRASSART",
+    "prenom": "Salome"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:36:47",
+    "genre": "F",
+    "nom": "LERAT",
+    "prenom": "Marie"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:45:39",
+    "genre": "F",
+    "nom": "METZGER",
+    "prenom": "Sarah"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:16:47",
+    "genre": "F",
+    "nom": "COLLE",
+    "prenom": "Myriam"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:30:21",
+    "genre": "F",
+    "nom": "GIL",
+    "prenom": "Lise"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:10:03",
+    "genre": "F",
+    "nom": "SERVANT",
+    "prenom": "Alexia"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:13:15",
+    "genre": "F",
+    "nom": "GONTIER",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:48:13",
+    "genre": "F",
+    "nom": "BOUCHET",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "M7",
+    "temps": "02:41:46",
+    "genre": "F",
+    "nom": "LETELLIER",
+    "prenom": "Candice"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:52:05",
+    "genre": "F",
+    "nom": "GIRAULT",
+    "prenom": "Pauline"
+  },
+  {
+    "categorie": "M9",
+    "temps": "02:29:23",
+    "genre": "F",
+    "nom": "LAM",
+    "prenom": "Lucie"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:00:27",
+    "genre": "F",
+    "nom": "DUCHEMIN",
+    "prenom": "Eloise"
+  },
+  {
+    "categorie": "M4",
+    "temps": "02:40:10",
+    "genre": "F",
+    "nom": "CHABAUD",
+    "prenom": "Clementine"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:11:19",
+    "genre": "F",
+    "nom": "VERGNE",
+    "prenom": "Oceane"
+  },
+  {
+    "categorie": "M1",
+    "temps": "01:40:16",
+    "genre": "F",
+    "nom": "BONTEMPS",
+    "prenom": "Lilou"
+  },
+  {
+    "categorie": "M2",
+    "temps": "01:41:12",
+    "genre": "F",
+    "nom": "HUMBERT",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M8",
+    "temps": "01:08:32",
+    "genre": "F",
+    "nom": "GALLET",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:53:08",
+    "genre": "F",
+    "nom": "ROUTIER",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:53:15",
+    "genre": "F",
+    "nom": "JESTIN",
+    "prenom": "Emma"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:54:43",
+    "genre": "F",
+    "nom": "MALLARD",
+    "prenom": "Amandine"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:30:11",
+    "genre": "F",
+    "nom": "BUREL",
+    "prenom": "Valentine"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:10:46",
+    "genre": "F",
+    "nom": "ALONSO",
+    "prenom": "Elisa"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "02:40:20",
+    "genre": "F",
+    "nom": "BLONDEL",
+    "prenom": "Elisa"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:37:58",
+    "genre": "F",
+    "nom": "GALTIER",
+    "prenom": "Rose"
+  },
+  {
+    "categorie": "ELITE_2",
+    "temps": "01:38:53",
+    "genre": "F",
+    "nom": "GOUGEON",
+    "prenom": "Margaux"
+  },
+  {
+    "categorie": "M9",
+    "temps": "01:30:16",
+    "genre": "F",
+    "nom": "MONTAGNE",
+    "prenom": "Victoria"
+  },
+  {
+    "categorie": "M5",
+    "temps": "01:21:35",
+    "genre": "F",
+    "nom": "DOUCET",
+    "prenom": "Luna"
+  },
+  {
+    "categorie": "M3",
+    "temps": "02:42:19",
+    "genre": "F",
+    "nom": "MOUNIER",
+    "prenom": "Fanny"
+  },
+  {
+    "categorie": "M4",
+    "temps": "01:40:28",
+    "genre": "F",
+    "nom": "MONFORT",
+    "prenom": "Maeva"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:10:51",
+    "genre": "F",
+    "nom": "LAMOUR",
+    "prenom": "Clemence"
+  },
+  {
+    "categorie": "M7",
+    "temps": "01:02:53",
+    "genre": "F",
+    "nom": "LOPES",
+    "prenom": "Jeanne"
+  },
+  {
+    "categorie": "M8",
+    "temps": "02:01:22",
+    "genre": "F",
+    "nom": "BEAUDOIN",
+    "prenom": "Ines"
+  },
+  {
+    "categorie": "M1",
+    "temps": "02:53:22",
+    "genre": "F",
+    "nom": "AYMARD",
+    "prenom": "Alicia"
+  },
+  {
+    "categorie": "M5",
+    "temps": "02:00:01",
+    "genre": "F",
+    "nom": "COTTE",
+    "prenom": "Loane"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:47:25",
+    "genre": "F",
+    "nom": "PERSON",
+    "prenom": "Anais"
+  },
+  {
+    "categorie": "ELITE_1",
+    "temps": "01:53:46",
+    "genre": "F",
+    "nom": "BATAILLE",
+    "prenom": "Carla"
+  },
+  {
+    "categorie": "M3",
+    "temps": "01:07:34",
+    "genre": "F",
+    "nom": "BOIS",
+    "prenom": "Capucine"
+  },
+  {
+    "categorie": "M6",
+    "temps": "01:40:31",
+    "genre": "F",
+    "nom": "PIERSON",
+    "prenom": "Maelle"
+  }
+]
