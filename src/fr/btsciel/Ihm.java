@@ -22,9 +22,9 @@ public class Ihm {
 
     static void main(String[] args) {
         try {
-            Course.loadFile();
-        } catch (IOException e) {
-            System.out.println("Y a une erreur");
+            Course.loadBinFile();
+        } catch (Exception e) {
+            System.out.println("Y a une erreur"+e);
         }
 
         do {
@@ -132,6 +132,7 @@ public class Ihm {
                     try {
                         Course.saveFile();
                         Course.saveJsonFile();
+                        Course.saveBinFile();
                     } catch (IOException e) {
                         System.out.println("Une erreur est survenue lors de l'enregistrement des coureurs");
                     }

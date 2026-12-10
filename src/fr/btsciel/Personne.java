@@ -1,6 +1,8 @@
 package fr.btsciel;
 
-public class Personne {
+import java.io.Serializable;
+
+public class Personne implements Serializable {
     private Genre genre;
     private String nom;
     private String prenom;

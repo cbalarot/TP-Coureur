@@ -5,20 +5,19 @@ import com.google.gson.GsonBuilder;
 import com.google.gson.JsonPrimitive;
 import com.google.gson.JsonSerializer;
 
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.IOException;
-import java.io.Writer;
+import java.io.*;
+import java.lang.reflect.Array;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.List;
 import java.util.Optional;
 
 public class Course {
-    private static final ArrayList<Coureur> coureurs = new ArrayList<>();
+    private static ArrayList<Coureur> coureurs = new ArrayList<>();
 
     public static void loadFile() throws IOException {
         BufferedReader reader = Files.newBufferedReader(Paths.get("course.txt"));
@@ -89,6 +88,28 @@ public class Course {
         BufferedWriter writer = Files.newBufferedWriter(Path.of("course.json"));
         writer.write(json);
         writer.close();
+    }
+
+    public static void saveBinFile() throws IOException {
+        ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("course.bin"));
+//        for (Coureur coureur : coureurs) {
+//            oos.writeObject(coureur);
+//        }
+        oos.writeObject(coureurs);
+        oos.close();
+    }
+
+    public static void loadBinFile() throws IOException, ClassNotFoundException {
+        ObjectInputStream ois = new ObjectInputStream(new FileInputStream("course.bin"));
+//        while (true) {
+//            Coureur coureur = (Coureur) ois.readObject();
+//            if (coureur == null) {
+//                break;
+//            }
+//            coureurs.add(coureur);
+//        }
+        coureurs = (ArrayList<Coureur>) ois.readObject();
+        ois.close();
     }
 
     public static void removeRunner(int id) {
