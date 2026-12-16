@@ -16,9 +16,16 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Classe représentant une course, contenant une liste de coureurs et des méthodes pour gérer cette liste
+ */
 public class Course {
     private static ArrayList<Coureur> coureurs = new ArrayList<>();
 
+    /**
+     * Méthode pour charger les données de la course à partir d'un fichier texte
+     * @throws IOException
+     */
     public static void loadFile() throws IOException {
         BufferedReader reader = Files.newBufferedReader(Paths.get("course.txt"));
         String line;
@@ -35,41 +42,77 @@ public class Course {
         reader.close();
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par nom
+     * @return la liste des coureurs triée par nom
+     */
     public static ArrayList<Coureur> getSortByName() {
         coureurs.sort(Comparator.comparing(Coureur::getNom));
         return coureurs;
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par nom en ordre décroissant
+     * @return la liste des coureurs triée par nom en ordre décroissant
+     */
     public static ArrayList<Coureur> getSortByNameRev() {
         coureurs.sort((c1, c2) -> c2.getNom().compareTo(c1.getNom()));
         return coureurs;
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par prénom
+     * @return la liste des coureurs triée par prénom
+     */
     public static ArrayList<Coureur> getSortByFirstName() {
         coureurs.sort(Comparator.comparing(Coureur::getPrenom));
         return coureurs;
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par prénom en ordre décroissant
+     * @return la liste des coureurs triée par prénom en ordre décroissant
+     */
     public static ArrayList<Coureur> getSortByFirstNameRev() {
         coureurs.sort(Comparator.comparing(Coureur::getPrenom).reversed());
         return coureurs;
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par classement (temps)
+     * @return la liste des coureurs triée par classement (temps)
+     */
     public static ArrayList<Coureur> getSortByRank() {
         coureurs.sort(Comparator.comparing(Coureur::getTemps));
         return coureurs;
     }
 
+    /**
+     * Méthode pour obtenir la liste des coureurs triée par classement (temps) en ordre décroissant
+     * @return la liste des coureurs triée par classement (temps) en ordre décroissant
+     */
     public static ArrayList<Coureur> getSortByRankRev() {
         coureurs.sort(Comparator.comparing(Coureur::getTemps).reversed());
         return coureurs;
     }
 
+    /**
+     * Méthode pour ajouter un coureur à la liste des coureurs
+     * @param genre le genre du coureur
+     * @param nom le nom du coureur
+     * @param prenom le prénom du coureur
+     * @param categorie la catégorie du coureur
+     * @param temps le temps du coureur en secondes
+     */
     public static void addRunner(Genre genre, String nom, String prenom, Categorie categorie, int temps) {
         Coureur coureur = new Coureur(genre, nom, prenom, categorie, LocalTime.ofSecondOfDay(temps), coureurs.size());
         coureurs.add(coureur);
     }
 
+    /**
+     * Méthode pour sauvegarder la liste des coureurs dans un fichier texte
+     * @throws IOException
+     */
     public static void saveFile() throws IOException {
         BufferedWriter writer = Files.newBufferedWriter(Path.of("course.txt"));
         for (Coureur coureur : coureurs) {
@@ -79,6 +122,10 @@ public class Course {
         writer.close();
     }
 
+    /**
+     * Méthode pour sauvegarder la liste des coureurs dans un fichier JSON
+     * @throws IOException
+     */
     public static void saveJsonFile() throws IOException {
         Gson gson = new GsonBuilder()
                 .registerTypeAdapter(LocalTime.class,
@@ -90,6 +137,10 @@ public class Course {
         writer.close();
     }
 
+    /**
+     * Méthode pour charger la liste des coureurs à partir d'un fichier JSON
+     * @throws IOException
+     */
     public static void saveBinFile() throws IOException {
         ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("course.bin"));
 //        for (Coureur coureur : coureurs) {
@@ -99,6 +150,11 @@ public class Course {
         oos.close();
     }
 
+    /**
+     * Méthode pour charger la liste des coureurs à partir d'un fichier binaire
+     * @throws IOException
+     * @throws ClassNotFoundException
+     */
     public static void loadBinFile() throws IOException, ClassNotFoundException {
         ObjectInputStream ois = new ObjectInputStream(new FileInputStream("course.bin"));
 //        while (true) {
@@ -112,15 +168,29 @@ public class Course {
         ois.close();
     }
 
+    /**
+     * Méthode pour supprimer un coureur de la liste des coureurs
+     * @param id l'identifiant du coureur à supprimer
+     */
     public static void removeRunner(int id) {
         coureurs.removeIf(c -> c.getId() == id);
     }
 
+    /**
+     * Méthode pour remplacer un coureur dans la liste des coureurs
+     * @param id l'identifiant du coureur à remplacer
+     * @param coureur le nouveau coureur
+     */
     public static void replaceRunner(int id, Coureur coureur) {
         coureurs.removeIf(c -> c.getId() == id);
         coureurs.add(coureur);
     }
 
+    /**
+     * Méthode pour obtenir un coureur à partir de son identifiant
+     * @param id l'identifiant du coureur
+     * @return le coureur correspondant à l'identifiant, ou null si aucun coureur n'a cet identifiant
+     */
     public static Coureur getRunner(int id) {
         return coureurs.stream().filter(c -> c.getId() == id).findFirst().orElse(null);
     }

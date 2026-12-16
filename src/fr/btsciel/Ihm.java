@@ -6,6 +6,11 @@ import java.io.IOException;
 import java.time.LocalTime;
 import java.util.ArrayList;
 
+/**
+ * Classe représentant d'entré du programme
+ * @version 1.0
+ * @author Clement Balarot (@cleboost)
+ */
 public class Ihm {
     public static final String[] OPT = {
             "Afficher par ordre alphabétique de leur nom croissant",  //1
@@ -20,6 +25,10 @@ public class Ihm {
             "Sauvegarder la liste des coureurs", //10
     };
 
+    /**
+     * Point d'entrée de l'application
+     * @param args arguments de la ligne de commande
+     */
     static void main(String[] args) {
         try {
             Course.loadBinFile();
@@ -144,12 +153,19 @@ public class Ihm {
         } while (true);
     }
 
+    /**
+     * Méthode pour afficher le menu principal
+     */
     public static void showMenu() {
         for (int i = 0; i < OPT.length; i++) {
             System.out.println("[" + (i + 1) + "] " + OPT[i]);
         }
     }
 
+    /**
+     * Méthode pour afficher la liste des coureurs
+     * @param coureurs la liste des coureurs à afficher
+     */
     public static void showArray(ArrayList<Coureur> coureurs) {
         for (Coureur coureur : coureurs) {
             System.out.printf("%d\t\t\t%s\t\t%-15s\t %-15s\t%-10s\t%s\n", coureur.getId(), coureur.getGenre(),

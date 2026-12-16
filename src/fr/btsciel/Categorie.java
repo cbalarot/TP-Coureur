@@ -1,5 +1,8 @@
 package fr.btsciel;
 
+/**
+ * Enumération représentant le genre d'une personne
+ */
 public enum Categorie {
     ELITE_1, // 20 - 24 ans
     ELITE_2, // 25 à 29
