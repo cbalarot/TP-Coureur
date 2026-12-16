@@ -12,6 +12,9 @@ import java.util.ArrayList;
  * @author Clement Balarot (@cleboost)
  */
 public class Ihm {
+    /**
+     * Tableau contenant les différentes options du menu
+     */
     public static final String[] OPT = {
             "Afficher par ordre alphabétique de leur nom croissant",  //1
             "Afficher par ordre alphabétique de leur nom décroissant", //2

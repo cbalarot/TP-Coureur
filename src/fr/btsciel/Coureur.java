@@ -6,8 +6,17 @@ import java.time.LocalTime;
  * Classe représentant un coureur, héritant de la classe Personne
  */
 public class Coureur extends Personne {
+    /**
+     * Catégorie du coureur
+     */
     private Categorie categorie;
+    /**
+     * Temps du coureur
+     */
     private LocalTime temps;
+    /**
+     * Identifiant du coureur (interne piouyr la gestion des modifications et des suppression)
+     */
     private int id;
 
     /**

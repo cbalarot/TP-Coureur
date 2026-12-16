@@ -6,8 +6,17 @@ import java.io.Serializable;
  * Classe représentant une personne
  */
 public class Personne implements Serializable {
+    /**
+     * Genre de la personne
+     */
     private Genre genre;
+    /**
+     * Nom de la personne
+     */
     private String nom;
+    /**
+     * Prénom de la personne
+     */
     private String prenom;
 
     /**
