@@ -24,7 +24,7 @@ public class Course {
 
     /**
      * Méthode pour charger les données de la course à partir d'un fichier texte
-     * @throws IOException
+     * @throws IOException Exception si une erreur survient lors de la lecture du fichier
      */
     public static void loadFile() throws IOException {
         BufferedReader reader = Files.newBufferedReader(Paths.get("course.txt"));
@@ -111,7 +111,7 @@ public class Course {
 
     /**
      * Méthode pour sauvegarder la liste des coureurs dans un fichier texte
-     * @throws IOException
+     * @throws IOException Exception si une erreur survient lors de l'écriture du fichier
      */
     public static void saveFile() throws IOException {
         BufferedWriter writer = Files.newBufferedWriter(Path.of("course.txt"));
@@ -124,7 +124,7 @@ public class Course {
 
     /**
      * Méthode pour sauvegarder la liste des coureurs dans un fichier JSON
-     * @throws IOException
+     * @throws IOException Exception si une erreur survient lors de l'écriture du fichier
      */
     public static void saveJsonFile() throws IOException {
         Gson gson = new GsonBuilder()
@@ -139,7 +139,7 @@ public class Course {
 
     /**
      * Méthode pour charger la liste des coureurs à partir d'un fichier JSON
-     * @throws IOException
+     * @throws IOException Exception si une erreur survient lors de la lecture du fichier
      */
     public static void saveBinFile() throws IOException {
         ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("course.bin"));
@@ -152,8 +152,8 @@ public class Course {
 
     /**
      * Méthode pour charger la liste des coureurs à partir d'un fichier binaire
-     * @throws IOException
-     * @throws ClassNotFoundException
+     * @throws IOException Exception si une erreur survient lors de la lecture du fichier
+     * @throws ClassNotFoundException Exception si la classe Coureur n'est pas trouvée lors du parsing
      */
     public static void loadBinFile() throws IOException, ClassNotFoundException {
         ObjectInputStream ois = new ObjectInputStream(new FileInputStream("course.bin"));

@@ -21,12 +21,12 @@ public class Coureur extends Personne {
 
     /**
      * Constructeur de la classe Coureur
-     * @param genre
-     * @param nom
-     * @param prenom
-     * @param categorie
-     * @param temps
-     * @param id
+     * @param genre le genre du coureur
+     * @param nom le nom du coureur
+     * @param prenom le prénom du coureur
+     * @param categorie la catégorie du coureur
+     * @param temps le temps du coureur
+     * @param id l'identifiant du coureur
      */
     public Coureur(Genre genre, String nom, String prenom, Categorie categorie, LocalTime temps, int id) {
         super(genre, nom, prenom);
