@@ -198,6 +198,12 @@ public class Course {
         return coureurs.stream().filter(c -> c.getId() == id).findFirst().orElse(null);
     }
 
+    /**
+     * Méthode pour calculer la différence de temps entre deux coureurs
+     * @param id1 l'identifiant du premier coureur
+     * @param id2 l'identifiant du deuxième coureur
+     * @return la différence de temps en secondes entre les deux coureurs
+     */
     public static int diffTemps(int id1, int id2) {
         Coureur c1 = getRunner(id1);
         Coureur c2 = getRunner(id2);
