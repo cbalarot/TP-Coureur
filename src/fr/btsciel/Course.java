@@ -21,6 +21,7 @@ import java.util.Optional;
  */
 public class Course {
     private static ArrayList<Coureur> coureurs = new ArrayList<>();
+    private static int nextId = 0;
 
     /**
      * Méthode pour charger les données de la course à partir d'un fichier texte
@@ -36,7 +37,7 @@ public class Course {
             Coureur coureur = new Coureur(Genre.valueOf(fields[0].trim()), fields[1].trim(),
                     fields[2].trim(),
                     Categorie.valueOf(fields[3].trim()), LocalTime.ofSecondOfDay(Integer.parseInt(fields[4].trim())),
-                    coureurs.size());
+                    nextId++);
             coureurs.add(coureur);
         }
         reader.close();
@@ -105,7 +106,7 @@ public class Course {
      * @param temps le temps du coureur en secondes
      */
     public static void addRunner(Genre genre, String nom, String prenom, Categorie categorie, int temps) {
-        Coureur coureur = new Coureur(genre, nom, prenom, categorie, LocalTime.ofSecondOfDay(temps), coureurs.size());
+        Coureur coureur = new Coureur(genre, nom, prenom, categorie, LocalTime.ofSecondOfDay(temps), nextId++);
         coureurs.add(coureur);
     }
 
@@ -165,6 +166,8 @@ public class Course {
 //            coureurs.add(coureur);
 //        }
         coureurs = (ArrayList<Coureur>) ois.readObject();
+        nextId = coureurs.stream().mapToInt(Coureur::getId).max().orElse(-1) + 1; // recup le plus gros id deja dans
+        // le bin puis ajoute 1 pour preparer le prichain
         ois.close();
     }
 

@@ -34,7 +34,9 @@ public class Ihm {
      */
     static void main(String[] args) {
         try {
+            //On choisit avec quelle fonction on veut charger les données
             Course.loadBinFile();
+            //Course.loadFile();
         } catch (Exception e) {
             System.out.println("Y a une erreur"+e);
         }
