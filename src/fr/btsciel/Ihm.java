@@ -162,7 +162,8 @@ public class Ihm {
                     System.out.print("Entrez l'identifiant du deuxième coureur : ");
                     id2 = In.readInteger();
                     int diff = Course.diffTemps(id1, id2);
-                    System.out.println("La différence de temps est de " + diff + " secondes\n");
+                    LocalTime l = LocalTime.ofSecondOfDay(diff);
+                    System.out.println("La différence de temps est de " + l);
                     break;
                 default:
                     System.out.println("Cette commande n'est pas valide");
