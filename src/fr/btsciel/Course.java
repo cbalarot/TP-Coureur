@@ -197,4 +197,10 @@ public class Course {
     public static Coureur getRunner(int id) {
         return coureurs.stream().filter(c -> c.getId() == id).findFirst().orElse(null);
     }
+
+    public static int diffTemps(int id1, int id2) {
+        Coureur c1 = getRunner(id1);
+        Coureur c2 = getRunner(id2);
+        return c1.getTemps().toSecondOfDay() - c2.getTemps().toSecondOfDay();
+    }
 }

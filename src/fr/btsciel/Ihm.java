@@ -8,8 +8,9 @@ import java.util.ArrayList;
 
 /**
  * Classe représentant d'entré du programme
- * @version 1.0
+ *
  * @author Clement Balarot (@cleboost)
+ * @version 1.0
  */
 public class Ihm {
     /**
@@ -26,10 +27,12 @@ public class Ihm {
             "Supprimer un coureur", //8
             "Modifier un coureur", //9
             "Sauvegarder la liste des coureurs", //10
+            "Différence de temps entre deux coureurs" //11
     };
 
     /**
      * Point d'entrée de l'application
+     *
      * @param args arguments de la ligne de commande
      */
     static void main(String[] args) {
@@ -38,7 +41,7 @@ public class Ihm {
             Course.loadBinFile();
             //Course.loadFile();
         } catch (Exception e) {
-            System.out.println("Y a une erreur"+e);
+            System.out.println("Y a une erreur" + e);
         }
 
         do {
@@ -151,6 +154,16 @@ public class Ihm {
                         System.out.println("Une erreur est survenue lors de l'enregistrement des coureurs");
                     }
                     break;
+                case 11:
+                    System.out.println("Différence de temps entre deux coureurs");
+                    int id1, id2;
+                    System.out.print("Entrez l'identifiant du premier coureur : ");
+                    id1 = In.readInteger();
+                    System.out.print("Entrez l'identifiant du deuxième coureur : ");
+                    id2 = In.readInteger();
+                    int diff = Course.diffTemps(id1, id2);
+                    System.out.println("La différence de temps est de " + diff + " secondes\n");
+                    break;
                 default:
                     System.out.println("Cette commande n'est pas valide");
                     break;
@@ -169,6 +182,7 @@ public class Ihm {
 
     /**
      * Méthode pour afficher la liste des coureurs
+     *
      * @param coureurs la liste des coureurs à afficher
      */
     public static void showArray(ArrayList<Coureur> coureurs) {
